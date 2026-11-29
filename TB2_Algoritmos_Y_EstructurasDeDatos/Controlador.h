@@ -32,54 +32,20 @@ public:
 	~Controlador() {
 
 	}
-
-	//PROVISONAL (usa Progreso como esta ahora)
-	void guardarProgresoEstudiantes() {
-		vector<RegistroProgreso> registros;
-		for (int id = ESTUDIANTE_BASE; id <= ESTUDIANTE_LIMITE; id++) {
-			Estudiante* e = estudiantesEstructura.getEstudiante(id);
-			if (e != nullptr) {
-				RegistroProgreso registro;
-				registro.idEstudiante = id;
-				/*registro.progresoCurso = e->getProgreso().getProgresoCurso();
-				registro.progresoModulo = e->getProgreso().getProgresoModulo();
-				registro.progresoLeccion = e->getProgreso().getProgresoLeccion();
-				registro.progresoEjercicio = e->getProgreso().getProgresoEjercicio();*/
-				registros.push_back(registro);
-			}
-		}
-		gestorArchivos.guardarProgresos(registros);
-	}
-
-	//PROVISONAL x2
-
-	void cargarProgresoEstudiantes() {
-		vector<RegistroProgreso> registros;
-		if (!gestorArchivos.cargarProgresos(registros)) {
-			return;
-		}
-		for (size_t i = 0; i < registros.size(); i++) {
-			Estudiante* e = estudiantesEstructura.getEstudiante(registros[i].idEstudiante);
-			if (e != nullptr) {
-				/*e->getProgreso().setProgresoCurso(registros[i].progresoCurso);
-				e->getProgreso().setProgresoModulo(registros[i].progresoModulo);
-				e->getProgreso().setProgresoLeccion(registros[i].progresoLeccion);
-				e->getProgreso().setProgresoEjercicio(registros[i].progresoEjercicio);*/
-			}
-		}
-	}
-
+		
 	void cargarDatos() {
 		if (gestorArchivos.existeContenido()) {
 			gestorArchivos.cargarContenido(profesoresEstructura, estudiantesEstructura, cursosEstructura, modulosEstructura, leccionesEstructura, ejerciciosEstructura);
-			cargarProgresoEstudiantes();
+			generarJerarquia(jerarquiaEstructura, cursosEstructura, modulosEstructura, leccionesEstructura);
+			gestorArchivos.cargarProgresos(progresosEstructura, estudiantesEstructura, cursosEstructura, jerarquiaEstructura);
 		}
 		else {
 			generarTodo(jerarquiaEstructura, profesoresEstructura, estudiantesEstructura, cursosEstructura, modulosEstructura, leccionesEstructura, ejerciciosEstructura, progresosEstructura);
 			gestorArchivos.guardarContenido(profesoresEstructura, estudiantesEstructura, cursosEstructura, modulosEstructura, leccionesEstructura, ejerciciosEstructura);
-			guardarProgresoEstudiantes();
+			gestorArchivos.guardarHistorialesEjercicios(progresosEstructura, cursosEstructura);
 		}
 	}
+
 	void adminLogica() {
 		int op;
 		do {
@@ -131,6 +97,7 @@ public:
 			}
 		} while (op != 7);
 	}
+
 	void profesorLogica() {
 		int op;
 		int idCurso = profesor->getIdCurso();
@@ -201,6 +168,7 @@ public:
 			}
 		} while (op != 11);
 	}
+
 	void programa() {
 		cargarDatos();
 		// Descomentar/comentar pause para ver mensajes del generador

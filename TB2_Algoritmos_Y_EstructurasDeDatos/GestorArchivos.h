@@ -15,7 +15,8 @@
 #include "Ejercicio.h"
 #include "EjercicioHashTable.h" 
 #include "HistorialEjercicio.h" 
-#include "HistorialEvaluacion.h"
+#include "Progreso.h"
+#include "ProgresoHashTable.h"
 
 using namespace std;
 
@@ -28,32 +29,16 @@ const string ArchivoLecciones = "lecciones.txt";
 const string ArchivoEjercicios = "ejercicios.txt";
 
 //para archivos binarios
-const string ArchivoProgreso = "progreso.dat";
 const string ArchivoHistorialEjercicios = "historialEjercicios.dat";
-const string ArchivoHistorialEvaluaciones = "historialEvaluaciones.dat";
-
-struct RegistroProgreso {
-    int idEstudiante;
-    int progresoCurso;
-    int progresoModulo;
-    int progresoLeccion;
-    int progresoEjercicio;
-};
 
 struct RegistroHistorialEjercicio {
     int idEstudiante;
     int idEjercicio;
 };
 
-struct RegistroHistorialEvaluacion {
-    int idEstudiante;
-    int idEvaluacion;
-    int intentos;
-};
-
 class GestorArchivos {
 private:
-	//los saltos de linea se codifican como \n y las barras como \\ para que no se confundan con los saltos de linea reales
+    //los saltos de linea se codifican como \n y las barras como \\ para que no se confundan con los saltos de linea reales
     string codificarTexto(string ptexto) {
         string resultado = "";
         for (size_t i = 0; i < ptexto.length(); i++) {
@@ -197,12 +182,68 @@ private:
         return nullptr;
     }
 
+    //recorridos para el historial de ejercicios
+    void escribirHistorialesDeCursos(ofstream& parchivo, NodoCurso<Curso>* pnodo, ProgresoHashTable<Progreso>& pprogresos) {
+        if (pnodo == nullptr) {
+            return;
+        }
+        escribirHistorialesDeCursos(parchivo, pnodo->izquierda, pprogresos);
+        const vector<int>& ids = pnodo->dato.getIdsEstudiantes();
+        for (size_t i = 0; i < ids.size(); i++) {
+            Progreso* progreso = pprogresos.getProgreso(ids[i]);
+            if (progreso != nullptr) {
+                const vector<int>& ejercicios = progreso->getHistorialEjercicios().getIdsEjercicios();
+                for (size_t j = 0; j < ejercicios.size(); j++) {
+                    RegistroHistorialEjercicio registro;
+                    registro.idEstudiante = ids[i];
+                    registro.idEjercicio = ejercicios[j];
+                    parchivo.write((char*)&registro, sizeof(RegistroHistorialEjercicio));
+                }
+            }
+        }
+        escribirHistorialesDeCursos(parchivo, pnodo->derecha, pprogresos);
+    }
+
+    void crearProgresosDeCursos(NodoCurso<Curso>* pnodo, ProgresoHashTable<Progreso>& pprogresos,
+        EstudianteHashTable<Estudiante>& pestudiantes, Jerarquia<NodoJerarquia>& pjerarquia) {
+        if (pnodo == nullptr) {
+            return;
+        }
+        crearProgresosDeCursos(pnodo->izquierda, pprogresos, pestudiantes, pjerarquia);
+        const vector<int>& ids = pnodo->dato.getIdsEstudiantes();
+        for (size_t i = 0; i < ids.size(); i++) {
+            Estudiante* estudiante = pestudiantes.getEstudiante(ids[i]);
+            if (estudiante != nullptr) {
+                Progreso nuevoProgreso(ids[i], estudiante->getIdCurso(), pjerarquia);
+                pprogresos.insertar(nuevoProgreso);
+            }
+        }
+        crearProgresosDeCursos(pnodo->derecha, pprogresos, pestudiantes, pjerarquia);
+    }
+
+    void actualizarProgresosDeCursos(NodoCurso<Curso>* pnodo, ProgresoHashTable<Progreso>& pprogresos, EstudianteHashTable<Estudiante>& pestudiantes) {
+        if (pnodo == nullptr) {
+            return;
+        }
+        actualizarProgresosDeCursos(pnodo->izquierda, pprogresos, pestudiantes);
+        const vector<int>& ids = pnodo->dato.getIdsEstudiantes();
+        for (size_t i = 0; i < ids.size(); i++) {
+            Progreso* progreso = pprogresos.getProgreso(ids[i]);
+            Estudiante* estudiante = pestudiantes.getEstudiante(ids[i]);
+            if (progreso != nullptr && estudiante != nullptr) {
+                progreso->actualizarProgreso();
+                estudiante->setProgreso(progreso->getProgresoCurso());
+            }
+        }
+        actualizarProgresosDeCursos(pnodo->derecha, pprogresos, pestudiantes);
+    }
+
 public:
     GestorArchivos() {}
     ~GestorArchivos() {}
 
-	// ARCHIVOS DE TEXTO
-    
+    // ARCHIVOS DE TEXTO
+
     bool existeContenido() {
         return existeArchivo(ArchivoProfesores) && existeArchivo(ArchivoCursos) &&
             existeArchivo(ArchivoEstudiantes) && existeArchivo(ArchivoModulos) &&
@@ -317,7 +358,7 @@ public:
 
     // Cargar
 
-	//caragan en el oden: profesores, cursos, estudiantes, modulos, lecciones, ejercicios porque dependen del anterior
+    //caragan en el oden: profesores, cursos, estudiantes, modulos, lecciones, ejercicios porque dependen del anterior
 
     bool cargarProfesores(ProfesorBST<Profesor>& pprofesores) {
         ifstream archivo;
@@ -487,95 +528,44 @@ public:
             cargarEjercicios(pejercicios, plecciones);
     }
 
-	// ARCHIVOS BINARIOS
+    // ARCHIVOS BINARIOS
+    //el progreso se calcula a partir del historial de ejercicios de cada estudiante
 
-    // Progreso
+    // Historial de ejercicios
 
-    bool guardarProgresos(const vector<RegistroProgreso>& pregistros) {
+    bool guardarHistorialesEjercicios(ProgresoHashTable<Progreso>& pprogresos, CursoAVL<Curso>& pcursos) {
         ofstream archivo;
-        archivo.open(ArchivoProgreso.c_str(), ios::out | ios::binary);
+        archivo.open(ArchivoHistorialEjercicios.c_str(), ios::out | ios::binary);
         if (!archivo.is_open()) {
             return false;
         }
-        for (size_t i = 0; i < pregistros.size(); i++) {
-            RegistroProgreso registro = pregistros[i];
-            archivo.write((char*)&registro, sizeof(RegistroProgreso));
-        }
+        escribirHistorialesDeCursos(archivo, pcursos.getRaiz(), pprogresos);
         bool correcto = !(!archivo);
         archivo.close();
         return correcto;
     }
 
-    bool cargarProgresos(vector<RegistroProgreso>& pregistros) {
+    bool cargarProgresos(ProgresoHashTable<Progreso>& pprogresos, EstudianteHashTable<Estudiante>& pestudiantes,
+        CursoAVL<Curso>& pcursos, Jerarquia<NodoJerarquia>& pjerarquia) {
+        crearProgresosDeCursos(pcursos.getRaiz(), pprogresos, pestudiantes, pjerarquia);
+
         ifstream archivo;
-        archivo.open(ArchivoProgreso.c_str(), ios::in | ios::binary);
+        archivo.open(ArchivoHistorialEjercicios.c_str(), ios::in | ios::binary);
         if (!archivo.is_open()) {
+            actualizarProgresosDeCursos(pcursos.getRaiz(), pprogresos, pestudiantes);
             return false;
         }
-        RegistroProgreso registro;
-        while (archivo.read((char*)&registro, sizeof(RegistroProgreso))) {
-            pregistros.push_back(registro);
+        RegistroHistorialEjercicio registro;
+        while (archivo.read((char*)&registro, sizeof(RegistroHistorialEjercicio))) {
+            Progreso* progreso = pprogresos.getProgreso(registro.idEstudiante);
+            if (progreso != nullptr) {
+                progreso->getHistorialEjercicios().agregar(registro.idEjercicio);
+            }
         }
         archivo.close();
+        actualizarProgresosDeCursos(pcursos.getRaiz(), pprogresos, pestudiantes);
         return true;
     }
-
-    bool guardarProgreso(int pidEstudiante, int pprogresoCurso, int pprogresoModulo, int pprogresoLeccion, int pprogresoEjercicio) {
-        RegistroProgreso nuevo;
-        nuevo.idEstudiante = pidEstudiante;
-        nuevo.progresoCurso = pprogresoCurso;
-        nuevo.progresoModulo = pprogresoModulo;
-        nuevo.progresoLeccion = pprogresoLeccion;
-        nuevo.progresoEjercicio = pprogresoEjercicio;
-
-        fstream archivo;
-        archivo.open(ArchivoProgreso.c_str(), ios::in | ios::out | ios::binary);
-        if (archivo.is_open()) {
-            RegistroProgreso registro;
-            int posicion = 0;
-            while (archivo.read((char*)&registro, sizeof(RegistroProgreso))) {
-                if (registro.idEstudiante == pidEstudiante) {
-                    archivo.seekp(posicion * sizeof(RegistroProgreso), ios::beg);
-                    archivo.write((char*)&nuevo, sizeof(RegistroProgreso));
-                    bool correcto = !(!archivo);
-                    archivo.close();
-                    return correcto;
-                }
-                posicion++;
-            }
-            archivo.close();
-        }
-
-        ofstream salida;
-        salida.open(ArchivoProgreso.c_str(), ios::out | ios::app | ios::binary);
-        if (!salida.is_open()) {
-            return false;
-        }
-        salida.write((char*)&nuevo, sizeof(RegistroProgreso));
-        bool correcto = !(!salida);
-        salida.close();
-        return correcto;
-    }
-
-    bool cargarProgreso(int pidEstudiante, RegistroProgreso& pregistro) {
-        ifstream archivo;
-        archivo.open(ArchivoProgreso.c_str(), ios::in | ios::binary);
-        if (!archivo.is_open()) {
-            return false;
-        }
-        RegistroProgreso registro;
-        while (archivo.read((char*)&registro, sizeof(RegistroProgreso))) {
-            if (registro.idEstudiante == pidEstudiante) {
-                pregistro = registro;
-                archivo.close();
-                return true;
-            }
-        }
-        archivo.close();
-        return false;
-    }
-
-    // Historial de ejercicios
 
     bool agregarEjercicioCompletado(int pidEstudiante, int pidEjercicio) {
         ofstream archivo;
@@ -602,62 +592,6 @@ public:
         while (archivo.read((char*)&registro, sizeof(RegistroHistorialEjercicio))) {
             if (registro.idEstudiante == pidEstudiante) {
                 phistorial.agregar(registro.idEjercicio);
-            }
-        }
-        archivo.close();
-        return true;
-    }
-
-    // Historial de evaluaciones
-
-    bool registrarIntentoEvaluacion(int pidEstudiante, int pidEvaluacion, int pintentos = 1) {
-        if (pintentos <= 0) {
-            return false;
-        }
-        fstream archivo;
-        archivo.open(ArchivoHistorialEvaluaciones.c_str(), ios::in | ios::out | ios::binary);
-        if (archivo.is_open()) {
-            RegistroHistorialEvaluacion registro;
-            int posicion = 0;
-            while (archivo.read((char*)&registro, sizeof(RegistroHistorialEvaluacion))) {
-                if (registro.idEstudiante == pidEstudiante && registro.idEvaluacion == pidEvaluacion) {
-                    registro.intentos += pintentos;
-                    archivo.seekp(posicion * sizeof(RegistroHistorialEvaluacion), ios::beg);
-                    archivo.write((char*)&registro, sizeof(RegistroHistorialEvaluacion));
-                    bool correcto = !(!archivo);
-                    archivo.close();
-                    return correcto;
-                }
-                posicion++;
-            }
-            archivo.close();
-        }
-
-        ofstream salida;
-        salida.open(ArchivoHistorialEvaluaciones.c_str(), ios::out | ios::app | ios::binary);
-        if (!salida.is_open()) {
-            return false;
-        }
-        RegistroHistorialEvaluacion nuevo;
-        nuevo.idEstudiante = pidEstudiante;
-        nuevo.idEvaluacion = pidEvaluacion;
-        nuevo.intentos = pintentos;
-        salida.write((char*)&nuevo, sizeof(RegistroHistorialEvaluacion));
-        bool correcto = !(!salida);
-        salida.close();
-        return correcto;
-    }
-
-    bool cargarHistorialEvaluacion(int pidEstudiante, HistorialEvaluacion& phistorial) {
-        ifstream archivo;
-        archivo.open(ArchivoHistorialEvaluaciones.c_str(), ios::in | ios::binary);
-        if (!archivo.is_open()) {
-            return false;
-        }
-        RegistroHistorialEvaluacion registro;
-        while (archivo.read((char*)&registro, sizeof(RegistroHistorialEvaluacion))) {
-            if (registro.idEstudiante == pidEstudiante) {
-                phistorial.registrar(registro.idEvaluacion, registro.intentos);
             }
         }
         archivo.close();

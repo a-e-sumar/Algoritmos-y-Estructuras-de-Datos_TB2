@@ -1,0 +1,200 @@
+30000 10000
+Logica Integral
+30001 10001
+Computacion Basico
+30002 10002
+Estadistica I
+30003 10003
+Logica Integral
+30004 10004
+Algoritmos Practico
+30005 10005
+Desarrollo Web Avanzado
+30006 10006
+Estadistica Avanzado
+30007 10007
+Fisica Integral
+30008 10008
+Bases de Datos Basico
+30009 10009
+Algoritmos IV
+30010 10010
+Inteligencia Artificial IV
+30011 10011
+Algoritmos Avanzado
+30012 10012
+Programacion Practico
+30013 10013
+Gestion de Proyectos Practico
+30014 10014
+Logica I
+30015 10015
+Matematica Practico
+30016 10016
+Gestion de Proyectos Integral
+30017 10017
+Arquitectura de Computadoras Integral
+30018 10018
+Fisica III
+30019 10019
+Ingenieria de Software Practico
+30020 10020
+Diseno de Sistemas Practico
+30021 10021
+Arquitectura de Computadoras I
+30022 10022
+Computacion Practico
+30023 10023
+Desarrollo Web Basico
+30024 10024
+Computacion Fundamentos
+30025 10025
+Ciberseguridad III
+30026 10026
+Calculo III
+30027 10027
+Redes Practico
+30028 10028
+Redes III
+30029 10029
+Analisis de Datos Basico
+30030 10030
+Fisica Integral
+30031 10031
+Logica Avanzado
+30032 10032
+Gestion de Proyectos II
+30033 10033
+Computacion III
+30034 10034
+Diseno de Sistemas II
+30035 10035
+Logica Aplicado
+30036 10036
+Estadistica III
+30037 10037
+Ingenieria de Software Basico
+30038 10038
+Sistemas Operativos I
+30039 10039
+Estadistica IV
+30040 10040
+Desarrollo Web II
+30041 10041
+Estadistica II
+30042 10042
+Algoritmos Basico
+30043 10043
+Bases de Datos III
+30044 10044
+Bases de Datos III
+30045 10045
+Redes Practico
+30046 10046
+Arquitectura de Computadoras Aplicado
+30047 10047
+Ingenieria de Software III
+30048 10048
+Ciberseguridad Integral
+30049 10049
+Estadistica II
+30050 10050
+Estadistica Fundamentos
+30051 10051
+Ingenieria de Software Practico
+30052 10052
+Calculo Basico
+30053 10053
+Estadistica Avanzado
+30054 10054
+Ingenieria de Software II
+30055 10055
+Programacion Basico
+30056 10056
+Analisis de Datos Practico
+30057 10057
+Algoritmos Integral
+30058 10058
+Logica Integral
+30059 10059
+Estadistica Aplicado
+30060 10060
+Arquitectura de Computadoras Integral
+30061 10061
+Estadistica Fundamentos
+30062 10062
+Calculo IV
+30063 10063
+Logica Aplicado
+30064 10064
+Bases de Datos Fundamentos
+30065 10065
+Fisica Practico
+30066 10066
+Ciberseguridad Basico
+30067 10067
+Matematica Avanzado
+30068 10068
+Computacion Fundamentos
+30069 10069
+Algoritmos Fundamentos
+30070 10070
+Calculo IV
+30071 10071
+Analisis de Datos Basico
+30072 10072
+Desarrollo Web III
+30073 10073
+Bases de Datos III
+30074 10074
+Logica IV
+30075 10075
+Gestion de Proyectos II
+30076 10076
+Fisica Fundamentos
+30077 10077
+Estructuras de Datos II
+30078 10078
+Fisica Fundamentos
+30079 10079
+Matematica Integral
+30080 10080
+Sistemas Operativos Basico
+30081 10081
+Redes IV
+30082 10082
+Diseno de Sistemas Avanzado
+30083 10083
+Diseno de Sistemas III
+30084 10084
+Estructuras de Datos IV
+30085 10085
+Sistemas Operativos Avanzado
+30086 10086
+Estadistica Basico
+30087 10087
+Analisis de Datos Fundamentos
+30088 10088
+Fisica Avanzado
+30089 10089
+Gestion de Proyectos Practico
+30090 10090
+Bases de Datos Aplicado
+30091 10091
+Computacion Practico
+30092 10092
+Bases de Datos III
+30093 10093
+Ciberseguridad Aplicado
+30094 10094
+Estructuras de Datos Avanzado
+30095 10095
+Ciberseguridad Avanzado
+30096 10096
+Diseno de Sistemas III
+30097 10097
+Sistemas Operativos IV
+30098 10098
+Arquitectura de Computadoras Aplicado
+30099 10099
+Arquitectura de Computadoras Practico
