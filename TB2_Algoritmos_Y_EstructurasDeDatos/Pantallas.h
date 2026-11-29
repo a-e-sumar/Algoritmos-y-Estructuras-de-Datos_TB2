@@ -104,10 +104,11 @@ int pantallaAdmin() {
         cout << "3. Ver cursos" << endl;
         cout << "4. Ver modulos" << endl;
         cout << "5. Ver lecciones" << endl;
-        cout << "6. Cerrar sesion" << endl << endl;
+        cout << "6. Ver jerarquia" << endl;
+        cout << "7. Cerrar sesion" << endl << endl;
         cout << "Seleccione: ";
         cin >> opcion;
-    } while (opcion < 1 || opcion > 6);
+    } while (opcion < 1 || opcion > 7);
     return opcion;
 }
 

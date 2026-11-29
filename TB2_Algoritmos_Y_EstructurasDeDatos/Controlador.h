@@ -11,6 +11,7 @@ private:
 	Profesor* profesor;
 	Curso curso;
 	Evaluacion evaluacion;
+	Progreso progreso;
 	ProfesorBST<Profesor> profesoresEstructura;
 	EstudianteHashTable<Estudiante> estudiantesEstructura;
 	CursoAVL<Curso> cursosEstructura;
@@ -19,6 +20,9 @@ private:
 	EjercicioHashTable<Ejercicio> ejerciciosEstructura;
 	EstudianteGestor gestor;
 	GestorArchivos gestorArchivos;
+	Jerarquia<NodoJerarquia> jerarquiaEstructura;
+	ProgresoHashTable<Progreso> progresosEstructura;
+
 public:
 	Controlador() {
 		corriendo = true;
@@ -71,7 +75,7 @@ public:
 			cargarProgresoEstudiantes();
 		}
 		else {
-			generarTodo(profesoresEstructura, estudiantesEstructura, cursosEstructura, modulosEstructura, leccionesEstructura, ejerciciosEstructura);
+			generarTodo(jerarquiaEstructura, profesoresEstructura, estudiantesEstructura, cursosEstructura, modulosEstructura, leccionesEstructura, ejerciciosEstructura, progresosEstructura);
 			gestorArchivos.guardarContenido(profesoresEstructura, estudiantesEstructura, cursosEstructura, modulosEstructura, leccionesEstructura, ejerciciosEstructura);
 			guardarProgresoEstudiantes();
 		}
@@ -114,12 +118,18 @@ public:
 			}
 			case 6:
 			{
+				jerarquiaEstructura.mostrarGrafo();
+				pausarPantalla();
+				break;
+			}
+			case 7:
+			{
 				pantallaCierreSesion();
 			}
 			default:
 				break;
 			}
-		} while (op != 6);
+		} while (op != 7);
 	}
 	void profesorLogica() {
 		int op;

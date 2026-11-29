@@ -33,7 +33,7 @@ private:
 		return clave % TAM_ESTUDIANTES;
 	}
 	int funcionHash2(int clave) {
-		return 5483 - (clave % 4483);
+		return 4507 - (clave % 4483);
 	}
 	int calcularPosicion(int hashInicial, int salto, int colisiones) {
 		return (hashInicial + colisiones * salto) % TAM_ESTUDIANTES;

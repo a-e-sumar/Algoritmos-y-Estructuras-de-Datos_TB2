@@ -2,7 +2,6 @@
 #include <string>
 #include <iostream>
 #include "Usuario.h"
-#include "Progreso.h" // Cambiar despues de implementar ProgresoHashTable
 using namespace std;
 
 class Estudiante : public Usuario
@@ -48,7 +47,8 @@ public:
     // Setters
     void setIdProfesor(int pidProfesor) { idProfesor = pidProfesor; }
     void setIdCurso(int pidCurso) { idCurso = pidCurso; }
-    void setProgreso(double pporgreso) { progreso = pporgreso; }
+    void setProgreso(double pporgreso) { this->progreso = pporgreso; }
+
 
     // Metodos
     void mostrarEstudiante() {

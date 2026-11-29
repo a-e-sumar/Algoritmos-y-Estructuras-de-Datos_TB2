@@ -94,6 +94,7 @@ public:
 	HistorialEjercicio& getHistorialEjercicios() { return historialEjercicios; }
 	HistorialEvaluacion& getHistorialEvaluaciones() { return historialEvaluaciones; }
 
+	// Metodos
 	bool registrarEjercicio(int idEjercicio) {
 		bool registrado = historialEjercicios.agregar(idEjercicio);
 
@@ -157,6 +158,7 @@ public:
 			return;
 		}
 
+		int totalEjerciciosCurso = 0;
 		int totalModulos = cantidad[idxCurso];
 		if (totalModulos <= 0)
 			return;
@@ -180,6 +182,7 @@ public:
 					if (historialEjercicios.existe(leccion.idsEjercicios[k])) {
 						ejerciciosCompletados++;
 					}
+					totalEjerciciosCurso++;
 				}
 
 				leccion.progreso = porcentaje(ejerciciosCompletados, leccion.totalEjercicios);
@@ -196,6 +199,6 @@ public:
 			}
 		}
 
-		progresoCurso = porcentaje(modulosCompletados, (int)progresoModulos.size());
+		progresoCurso = porcentaje(historialEjercicios.getCantidad(), totalEjerciciosCurso);
 	}
 };

@@ -1,6 +1,8 @@
 #pragma once
 #include <string>
 #include <iostream>
+#include <vector>
+#include <algorithm>
 using namespace std;
 
 #include "Profesor.h"
@@ -17,6 +19,9 @@ using namespace std;
 #include "LeccionListaDoble.h"
 #include "Ejercicio.h"
 #include "EjercicioHashTable.h"
+#include "JerarquiaCursoGrafo.h"
+#include "Progreso.h"
+#include "ProgresoHashTable.h"
 
 const int PROFESORES = 100;
 const int ESTUDIANTES = 4000;
@@ -618,11 +623,159 @@ void generarLeccionesEjercicios(LeccionListaDoble<Leccion>& lecciones, Ejercicio
 
 }
 
-void generarTodo(ProfesorBST<Profesor>& profesores, EstudianteHashTable<Estudiante>& estudiantes, 
-    CursoAVL<Curso>& cursos, ModuloAVL<Modulo>& modulos, LeccionListaDoble<Leccion>& lecciones, EjercicioHashTable<Ejercicio>& ejercicios) {
+void generarJerarquia(Jerarquia<NodoJerarquia>& jerarquia, CursoAVL<Curso>& cursos, ModuloAVL<Modulo>& modulos, LeccionListaDoble<Leccion>& lecciones) {
+    // Crear los nodos
+    for (int i = 0; i < CURSOS; i++) {
+        int idCurso = CursoBASE + i;
+
+        Curso* curso = cursos.getCurso(idCurso);
+
+        if (curso != nullptr) {
+            jerarquia.agregarNodo( NodoJerarquia(curso->getIdCurso(), curso->getNombre()));
+        }
+    }
+    for (int i = 0; i < MODULOS; i++) {
+        int idModulo = ModuloBASE + i;
+
+        Modulo* modulo = modulos.getModulo(idModulo);
+
+        if (modulo != nullptr) {
+            jerarquia.agregarNodo(NodoJerarquia(modulo->getIdModulo(), modulo->getNombre()));
+        }
+    }
+    NodoLeccion<Leccion>* actualLeccion = lecciones.getHead();
+    while (actualLeccion != nullptr) {
+        Leccion& leccion = actualLeccion->dato;
+        const vector<int>& idsEjercicios = leccion.getIdsEjercicios();
+
+        jerarquia.agregarNodo(NodoJerarquia(leccion.getIdLeccion(), leccion.getNombre()));
+        
+        // Ejercicios
+        for (int i = 0; i < (int)idsEjercicios.size(); i++) {
+            int idEjercicio = idsEjercicios[i];
+            jerarquia.agregarNodo(NodoJerarquia(idEjercicio, "Ejercicio " + to_string(idEjercicio)));
+        }
+        actualLeccion = actualLeccion->siguiente;
+    }
+    // Conectar los nodos
+    for (int i = 0; i < CURSOS; i++) {
+        int idCurso = CursoBASE + i;
+        Curso* curso = cursos.getCurso(idCurso);
+
+        if (curso == nullptr) continue;
+
+        int idxCurso = jerarquia.buscarIndice(idCurso);
+
+        const vector<int>& idsModulos = curso->getIdsModulos();
+
+        for (int j = 0; j < (int)idsModulos.size(); j++) {
+            int idxModulo = jerarquia.buscarIndice(idsModulos[j]);
+
+            jerarquia.agregarArista(idxCurso, idxModulo);
+        }
+    }
+    for (int i = 0; i < MODULOS; i++) {
+        int idModulo = ModuloBASE + i;
+        Modulo* modulo = modulos.getModulo(idModulo);
+
+        if (modulo == nullptr) continue;
+
+        int idxModulo = jerarquia.buscarIndice(idModulo);
+
+        const vector<int>& idsLecciones = modulo->getIdsLecciones();
+
+        for (int j = 0; j < (int)idsLecciones.size(); j++) {
+            int idxLeccion = jerarquia.buscarIndice(idsLecciones[j]);
+
+            jerarquia.agregarArista(idxModulo, idxLeccion);
+        }
+    }
+    actualLeccion = lecciones.getHead();
+    while (actualLeccion != nullptr) {
+        Leccion& leccion = actualLeccion->dato;
+
+        int idxLeccion = jerarquia.buscarIndice(leccion.getIdLeccion());
+        const vector<int>& idsEjercicios = leccion.getIdsEjercicios();
+
+        for (int j = 0; j < (int)idsEjercicios.size(); j++) {
+            int idxEjercicio = jerarquia.buscarIndice(idsEjercicios[j]);
+
+            jerarquia.agregarArista(idxLeccion, idxEjercicio);
+        }
+
+        actualLeccion = actualLeccion->siguiente;
+    }
+
+    cout << "\nJerarquia generada correctamente\n";
+    cout << "Nodos esperados: " << CURSOS + MODULOS + LECCIONES + EJERCICIOS << endl;
+    cout << "Nodos del grafo: " << jerarquia.cantidadNodos() << endl;
+}
+
+void generarProgresoHistoriales(ProgresoHashTable<Progreso>& progresos, Jerarquia<NodoJerarquia>& jerarquia, EstudianteHashTable<Estudiante>& estudiantes) {
+    int progresosInsertados = 0;
+    for (int i = 0; i < ESTUDIANTES; i++)
+    {
+        int idEstudiante = EstudianteBASE + i;
+        Estudiante* estudiante = estudiantes.getEstudiante(idEstudiante);
+        int idCurso = estudiante->getIdCurso();
+
+        Progreso nuevoProgreso(idEstudiante, idCurso, jerarquia);
+        vector<int> idsEjerciciosCurso;
+
+        int idxCurso = jerarquia.buscarIndice(idCurso);
+
+        vector<int> indicesModulos;
+        jerarquia.obtenerAdyacentes(idxCurso, indicesModulos);
+
+        for (int j = 0; j < (int)indicesModulos.size(); j++) {
+
+            vector<int> indicesLecciones;
+            jerarquia.obtenerAdyacentes(indicesModulos[j], indicesLecciones);
+
+            for (int k = 0; k < (int)indicesLecciones.size(); k++) {
+
+                vector<int> indicesEjercicios;
+                jerarquia.obtenerAdyacentes(indicesLecciones[k], indicesEjercicios);
+
+                for (int m = 0; m < (int)indicesEjercicios.size(); m++) {
+
+                    NodoJerarquia nodoEjercicio = jerarquia.obtenerNodo(indicesEjercicios[m]);
+                    idsEjerciciosCurso.push_back(nodoEjercicio.id);
+                }
+            }
+        }
+
+        int number = rand() % idsEjerciciosCurso.size();
+        for (int i = 0; i < number; i++)
+        {
+            nuevoProgreso.getHistorialEjercicios().agregar(idsEjerciciosCurso[rand() % idsEjerciciosCurso.size()]);
+        }
+        nuevoProgreso.actualizarProgreso();
+
+        if (progresos.insertar(nuevoProgreso)) {
+
+            estudiante->setProgreso(nuevoProgreso.getProgresoCurso());
+            progresosInsertados++;
+        }
+    }
+
+    if (progresosInsertados != ESTUDIANTES) {
+        cout << "ADVERTENCIA: se insertaron " << progresosInsertados << " de " << ESTUDIANTES << " progresos\n";
+    }
+    else {
+        cout << "Se insertaron " << progresosInsertados << " de " << ESTUDIANTES << " progresos\n";
+    }
+}
+
+void generarTodo(Jerarquia<NodoJerarquia>& jerarquia, ProfesorBST<Profesor>& profesores, EstudianteHashTable<Estudiante>& estudiantes,
+    CursoAVL<Curso>& cursos, ModuloAVL<Modulo>& modulos, LeccionListaDoble<Leccion>& lecciones, EjercicioHashTable<Ejercicio>& ejercicios,
+    ProgresoHashTable<Progreso>& progresos) {
+
     generarProfesor(profesores);
     generarCursos(cursos);
     generarEstudiantes(estudiantes, profesores, cursos);
     generarModulosEvaluaciones(modulos, cursos);
     generarLeccionesEjercicios(lecciones, ejercicios, modulos);
+    generarJerarquia(jerarquia, cursos, modulos, lecciones);
+    generarProgresoHistoriales(progresos, jerarquia, estudiantes);
 }

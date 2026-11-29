@@ -9,8 +9,9 @@ const int PROGRESO_VACIA = 0;
 const int PROGRESO_OCUPADO = 1;
 const int PROGRESO_ELIMINADO = 2;
 
+template<typename T>
 struct HashProgreso {
-    Progreso dato;
+    T dato;
     int estado;
 
     HashProgreso() {
@@ -18,21 +19,20 @@ struct HashProgreso {
     }
 };
 
+template<typename T>
 class ProgresoHashTable
 {
 private:
-    HashProgreso tabla[TAM_PROGRESOS];
+    HashProgreso<T> tabla[TAM_PROGRESOS];
     int cantidad;
     int colisiones;
 
     int funcionHash(int clave) {
         return clave % TAM_PROGRESOS;
     }
-
     int funcionHash2(int clave) {
-        return 1 + (clave % (TAM_PROGRESOS - 1));
+        return 4507 - (clave % 4483);
     }
-
     int calcularPosicion(int hashInicial, int salto, int intento) {
         return (hashInicial + intento * salto) % TAM_PROGRESOS;
     }
@@ -46,20 +46,12 @@ public:
     ~ProgresoHashTable() {}
 
     // Getters
-    int getCantidad() {
-        return cantidad;
-    }
-
-    int getColisiones() {
-        return colisiones;
-    }
-
-    int getCapacidad() {
-        return TAM_PROGRESOS;
-    }
+    int getCantidad() { return cantidad; }
+    int getColisiones() { return colisiones; }
+    int getCapacidad() { return TAM_PROGRESOS; }
 
     // Insertar un progreso
-    bool insertar(Progreso dato) {
+    bool insertar(T dato) {
         int clave = dato.getIdEstudiante();
 
         if (cantidad >= TAM_PROGRESOS) {
@@ -93,8 +85,6 @@ public:
 
         return false;
     }
-
-    // Buscar la posicion de un estudiante
     int buscar(int clave) {
         int hashInicial = funcionHash(clave);
         int salto = funcionHash2(clave);
@@ -114,9 +104,7 @@ public:
 
         return -1;
     }
-
-    // Obtener el objeto Progreso por ID de estudiante
-    Progreso* getProgreso(int clave) {
+    T* getProgreso(int clave) {
         int posicion = buscar(clave);
 
         if (posicion == -1)
@@ -128,8 +116,6 @@ public:
     bool duplicado(int clave) {
         return buscar(clave) != -1;
     }
-
-    // Eliminar un progreso
     bool eliminar(int clave) {
         int posicion = buscar(clave);
 
@@ -143,17 +129,17 @@ public:
 
     void mostrar() {
         cout << "\n=== Tabla Hash de Progresos ===\n";
-        cout << "Posicion\tEstado\tID Estudiante\tProgreso\n";
+        cout << "Posicion\tEstado\tID Estudiante\tProgreso Curso\n";
 
         for (int i = 0; i < TAM_PROGRESOS; i++) {
             cout << i << "\t";
 
-            if (tabla[i].estado == PROGRESO_OCUPADO) {
+            if (tabla[i].estado == 1) {
                 cout << "Ocupado\t";
                 cout << tabla[i].dato.getIdEstudiante() << "\t\t";
                 cout << tabla[i].dato.getProgresoCurso() << "%\n";
             }
-            else if (tabla[i].estado == PROGRESO_ELIMINADO) {
+            else if (tabla[i].estado == 2) {
                 cout << "Eliminado\n";
             }
             else {
