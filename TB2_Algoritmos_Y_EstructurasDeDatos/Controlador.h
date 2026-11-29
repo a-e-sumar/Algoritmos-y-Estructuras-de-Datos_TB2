@@ -91,6 +91,7 @@ public:
 			case 7:
 			{
 				pantallaCierreSesion();
+				break;
 			}
 			default:
 				break;
@@ -162,6 +163,7 @@ public:
 			}
 			case 11: {
 				pantallaCierreSesion();
+				break;
 			}
 			default:
 				break;

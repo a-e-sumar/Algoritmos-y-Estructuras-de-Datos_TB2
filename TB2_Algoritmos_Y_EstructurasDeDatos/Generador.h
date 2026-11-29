@@ -424,19 +424,20 @@ static string respuestas[] = {
     "B", "A", "B", "B", "A", "A", "B", "B", "A", "B",
     "A", "B", "A", "A", "B", "A", "A", "B", "B", "A",
     "B", "A", "A", "A", "A", "B", "A", "A", "B", "A",
-    "B", "B", "A", "A", "A", "B", "A", "A", "A", "A",
-    "A", "A", "A", "A", "A", "A", "B", "A", "A", "A",
+    "B", "A", "A", "A", "B", "A", "A", "A", "A", "A",
     "A", "A", "A", "A", "A", "A", "A", "A", "A", "A",
-    "A", "A", "A", "A", "B", "B", "B", "A", "B", "B",
-    "A", "A", "A", "B", "A", "B", "A", "B", "A", "A",
-    "A", "A", "A", "A", "B", "A", "B", "A", "A", "B",
-    "B", "A", "B", "A", "A", "B", "A", "A", "A", "B",
-    "B", "A", "A", "A", "A", "A", "A", "B", "A", "A",
-    "B", "A", "A", "A", "A", "A", "B", "A", "A", "A",
-    "A", "A", "B", "A", "A", "A", "A", "A", "A", "A",
-    "A", "A", "A", "A", "A", "B", "A", "A", "A", "A",
     "A", "A", "A", "A", "A", "A", "A", "A", "A", "A",
-    "A", "A", "A", "A", "A", "A", "A", "A", "A", "A"
+    "A", "A", "A", "B", "A", "A", "A", "A", "A", "A",
+    "A", "B", "A", "A", "A", "A", "A", "A", "A", "A",
+    "A", "B", "A", "A", "A", "A", "B", "A", "A", "A",
+    "A", "A", "A", "A", "A", "A", "A", "A", "B", "A",
+    "A", "A", "A", "A", "A", "A", "A", "A", "A", "A",
+    "A", "A", "A", "A", "B", "A", "A", "A", "B", "A",
+    "A", "A", "A", "B", "A", "A", "A", "A", "A", "A",
+    "A", "A", "A", "A", "A", "A", "A", "A", "A", "A",
+    "A", "A", "A", "A", "A", "A", "A", "A", "A", "A",
+    "B", "A", "A", "A", "A", "A", "A", "A", "A", "A",
+    "A", "A", "A", "A"
 };
 
 int cantidadNombres() { return sizeof(nombres) / sizeof(nombres[0]); }
@@ -487,7 +488,7 @@ void generarProfesor(ProfesorBST<Profesor>& profesores) {
 
 void generarCursos(CursoAVL<Curso>& cursos) {
     int insertados = 0;
-    
+
     for (int i = 0; i < CURSOS; i++)
     {
         vector<int> listaEstudiantes;
@@ -631,7 +632,7 @@ void generarJerarquia(Jerarquia<NodoJerarquia>& jerarquia, CursoAVL<Curso>& curs
         Curso* curso = cursos.getCurso(idCurso);
 
         if (curso != nullptr) {
-            jerarquia.agregarNodo( NodoJerarquia(curso->getIdCurso(), curso->getNombre()));
+            jerarquia.agregarNodo(NodoJerarquia(curso->getIdCurso(), curso->getNombre()));
         }
     }
     for (int i = 0; i < MODULOS; i++) {
@@ -649,7 +650,7 @@ void generarJerarquia(Jerarquia<NodoJerarquia>& jerarquia, CursoAVL<Curso>& curs
         const vector<int>& idsEjercicios = leccion.getIdsEjercicios();
 
         jerarquia.agregarNodo(NodoJerarquia(leccion.getIdLeccion(), leccion.getNombre()));
-        
+
         // Ejercicios
         for (int i = 0; i < (int)idsEjercicios.size(); i++) {
             int idEjercicio = idsEjercicios[i];
