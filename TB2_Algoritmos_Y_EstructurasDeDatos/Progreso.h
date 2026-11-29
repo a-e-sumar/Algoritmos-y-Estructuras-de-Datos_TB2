@@ -60,6 +60,8 @@ public:
 	}
 
 	// Getters
+	int getIdEstudiante() { return idEstudiante; }
+	int getIdCurso() { return idCurso; }
 	double getProgresoCurso() { return progresoCurso; }
 	int getIndiceModulo(int pid) {
 		for (int i = 0; i < progresoModulos.size(); i++)
@@ -91,6 +93,17 @@ public:
 	}
 	HistorialEjercicio& getHistorialEjercicios() { return historialEjercicios; }
 	HistorialEvaluacion& getHistorialEvaluaciones() { return historialEvaluaciones; }
+
+	bool registrarEjercicio(int idEjercicio) {
+		bool registrado = historialEjercicios.agregar(idEjercicio);
+
+		if (registrado) {
+			actualizarProgreso();
+		}
+
+		return registrado;
+	}
+	bool registrarEvaluacion(int idEvaluacion, int intentos = 1) { return historialEvaluaciones.registrar(idEvaluacion, intentos); }
 
 	void calcularVectores(const Jerarquia<NodoJerarquia>& jerarquia) {
 		progresoModulos.clear();

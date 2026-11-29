@@ -522,7 +522,7 @@ void generarEstudiantes(EstudianteHashTable<Estudiante>& estudiantes, ProfesorBS
         string apellido = generarApellido();
         string correo = generarCorreo(nombre, apellido, id);
         string clave = "password123";
-        int progresoCurso = rand() % 101; // Cambiar despues de implementar ProgresoHashTable
+        double progresoCurso = 0.0;
 
         Estudiante newEstudiante(id, nombre, apellido, correo, clave, idProfesor, idCurso, progresoCurso);
         if (estudiantes.insertar(newEstudiante)) insertados++;

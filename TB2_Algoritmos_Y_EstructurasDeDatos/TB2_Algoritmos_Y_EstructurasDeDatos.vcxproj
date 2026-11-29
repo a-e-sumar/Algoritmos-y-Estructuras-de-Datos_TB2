@@ -166,6 +166,7 @@
     <ClInclude Include="Profesor.h" />
     <ClInclude Include="ProfesorBST.h" />
     <ClInclude Include="Progreso.h" />
+    <ClInclude Include="ProgresoHashTable.h" />
     <ClInclude Include="Pruebas.h" />
     <ClInclude Include="Usuario.h" />
   </ItemGroup>

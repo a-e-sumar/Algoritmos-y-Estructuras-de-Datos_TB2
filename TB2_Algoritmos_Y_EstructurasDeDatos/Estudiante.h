@@ -48,6 +48,7 @@ public:
     // Setters
     void setIdProfesor(int pidProfesor) { idProfesor = pidProfesor; }
     void setIdCurso(int pidCurso) { idCurso = pidCurso; }
+    void setProgreso(double pporgreso) { progreso = pporgreso; }
 
     // Metodos
     void mostrarEstudiante() {
