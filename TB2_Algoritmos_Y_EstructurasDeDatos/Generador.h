@@ -475,6 +475,9 @@ void generarProfesor(ProfesorBST<Profesor>& profesores) {
     if (insertados != PROFESORES) {
         cout << "ADVERTENCIA: se insertaron " << insertados << " de " << PROFESORES << " profesores\n";
     }
+    else {
+        cout << "Se insertaron " << insertados << " de " << PROFESORES << " profesores\n";
+    }
 }
 
 void generarCursos(CursoAVL<Curso>& cursos) {
@@ -493,6 +496,9 @@ void generarCursos(CursoAVL<Curso>& cursos) {
 
     if (insertados != CURSOS) {
         cout << "ADVERTENCIA: se insertaron " << insertados << " de " << CURSOS << " cursos\n";
+    }
+    else {
+        cout << "Se insertaron " << insertados << " de " << CURSOS << " profesores\n";
     }
 }
 
@@ -525,6 +531,9 @@ void generarEstudiantes(EstudianteHashTable<Estudiante>& estudiantes, ProfesorBS
     if (insertados != ESTUDIANTES) {
         cout << "ADVERTENCIA: se insertaron " << insertados << " de " << ESTUDIANTES << " estudiantes\n";
     }
+    else {
+        cout << "Se insertaron " << insertados << " de " << ESTUDIANTES << " estudiantes\n";
+    }
 }
 
 void generarModulosEvaluaciones(ModuloAVL<Modulo>& modulos, CursoAVL<Curso>& cursos) { //Tambien generar evaluaciones
@@ -553,6 +562,9 @@ void generarModulosEvaluaciones(ModuloAVL<Modulo>& modulos, CursoAVL<Curso>& cur
     }
     if (insertados != MODULOS) {
         cout << "ADVERTENCIA: se insertaron " << insertados << " de " << MODULOS << " modulos\n";
+    }
+    else {
+        cout << "Se insertaron " << insertados << " de " << MODULOS << " modulos\n";
     }
 }
 
@@ -594,8 +606,14 @@ void generarLeccionesEjercicios(LeccionListaDoble<Leccion>& lecciones, Ejercicio
     if (leccionesInsertadas != LECCIONES) {
         cout << "ADVERTENCIA: se insertaron " << leccionesInsertadas << " de " << LECCIONES << " lecciones\n";
     }
+    else {
+        cout << "Se insertaron " << leccionesInsertadas << " de " << LECCIONES << " lecciones\n";
+    }
     if (ejerciciosInsertados != EJERCICIOS) {
         cout << "ADVERTENCIA: se insertaron " << ejerciciosInsertados << " de " << EJERCICIOS << " ejercicios\n";
+    }
+    else {
+        cout << "Se insertaron " << ejerciciosInsertados << " de " << EJERCICIOS << " ejercicios\n";
     }
 
 }
@@ -604,7 +622,7 @@ void generarTodo(ProfesorBST<Profesor>& profesores, EstudianteHashTable<Estudian
     CursoAVL<Curso>& cursos, ModuloAVL<Modulo>& modulos, LeccionListaDoble<Leccion>& lecciones, EjercicioHashTable<Ejercicio>& ejercicios) {
     generarProfesor(profesores);
     generarCursos(cursos);
-    generarEstudiantes(estudiantes, profesores,cursos);
+    generarEstudiantes(estudiantes, profesores, cursos);
     generarModulosEvaluaciones(modulos, cursos);
     generarLeccionesEjercicios(lecciones, ejercicios, modulos);
 }

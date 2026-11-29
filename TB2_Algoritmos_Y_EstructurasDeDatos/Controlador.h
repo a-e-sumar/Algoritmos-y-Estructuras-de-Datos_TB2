@@ -193,8 +193,8 @@ public:
 	}
 	void programa() {
 		cargarDatos();
-		// Descomentar pause para ver si hay advertencias del generador
-		// pausarPantalla();
+		// Descomentar/comentar pause para ver mensajes del generador
+		pausarPantalla();
 		int op;
 		int id;
 		auto esProfesor = [](int id) { return id >= PROFESOR_BASE && id <= PROFESOR_LIMITE; };

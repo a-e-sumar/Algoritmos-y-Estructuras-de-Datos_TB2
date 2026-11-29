@@ -74,7 +74,7 @@ public:
 				tabla[posicion].dato = dato;
 				tabla[posicion].estado = OCUPADA;
 				cantidad++;
-				cout << "Estudiante insertado correctamente\n";
+				//cout << "Estudiante insertado correctamente\n";
 				return true;
 			}
 

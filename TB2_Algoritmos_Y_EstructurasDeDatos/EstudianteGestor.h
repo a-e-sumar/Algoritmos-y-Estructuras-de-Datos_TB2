@@ -43,7 +43,7 @@ private:
         vector<Estudiante> temporal(fin - inicio + 1);
 
         auto vaAntes = [](Estudiante& estudainteA, Estudiante& estudianteB) {
-            return estudainteA.getProgreso().getProgresoCurso() >= estudianteB.getProgreso().getProgresoCurso();
+            return estudainteA.getProgreso() >= estudianteB.getProgreso();
             };
 
         while (izquierda <= medio && derecha <= fin) {
@@ -210,7 +210,7 @@ public:
         for (size_t i = 0; i < estudiantes.size(); i++) {
             cout << i << ".\t" << estudiantes[i].getId() << "\t"
                 << estudiantes[i].getNombre() << " " << estudiantes[i].getApellido() << "\t\t"
-                << estudiantes[i].getProgreso().getProgresoCurso() << "%" << endl;
+                << estudiantes[i].getProgreso() << "%" << endl;
         }
         cout << endl;
     }
@@ -233,7 +233,7 @@ public:
     }
     void mayorProgreso() {
         auto compararMayor = [](Estudiante& a, Estudiante& b) {
-            return a.getProgreso().getProgresoCurso() > b.getProgreso().getProgresoCurso();
+            return a.getProgreso() > b.getProgreso();
             };
 
         int indiceMayor = 0;
@@ -248,7 +248,7 @@ public:
     }
     void menorProgreso() {
         auto compararMenor = [](Estudiante& a, Estudiante& b) {
-            return a.getProgreso().getProgresoCurso() < b.getProgreso().getProgresoCurso();
+            return a.getProgreso() < b.getProgreso();
             };
 
         int indiceMenor = 0;

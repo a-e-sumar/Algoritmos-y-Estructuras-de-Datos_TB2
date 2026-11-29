@@ -11,7 +11,7 @@ private:
     int idProfesor;
     int idCurso;
 
-    Progreso progreso; // Cambiar despues de implementar ProgresoHashTable
+    double progreso; // Cambiar despues de implementar ProgresoHashTable
 
 public:
     Estudiante() : Usuario() {
@@ -23,11 +23,10 @@ public:
         apellido = "";
         correo = "";
         contrasena = "";
-        progreso = Progreso(); // Cambiar despues de implementar ProgresoHashTable
+        progreso = 0.0; // Cambiar despues de implementar ProgresoHashTable
     }
 
-    Estudiante(int pid, string pnombre, string papellido, string pcorreo, string pcontrasena, int pidProfesor, int pidCurso,
-        int pprogresoCurso = 0, int pprogresoModulo = 0, int pprogresoLeccion = 0, int pprogresoEjercicio = 0 ) // Cambiar despues de implementar ProgresoHashTable
+    Estudiante(int pid, string pnombre, string papellido, string pcorreo, string pcontrasena, int pidProfesor, int pidCurso, double progresoCurso) // Cambiar despues de implementar ProgresoHashTable
         : Usuario(pid, 2, pnombre, papellido, pcorreo, pcontrasena) {
 
         idProfesor = pidProfesor;
@@ -38,13 +37,13 @@ public:
         apellido = papellido;
         correo = pcorreo;
         contrasena = pcontrasena;
-        progreso = Progreso(pid, pprogresoCurso, pprogresoModulo, pprogresoLeccion, pprogresoEjercicio); // Cambiar despues de implementar ProgresoHashTable
+        progreso = progresoCurso;
     }
 
     // Getters
     int getIdProfesor() { return idProfesor; }
     int getIdCurso() { return idCurso; }
-    Progreso& getProgreso() { return progreso; }  // Cambiar despues de implementar ProgresoHashTable
+    double getProgreso() { return progreso; }  // Cambiar despues de implementar ProgresoHashTable
 
     // Setters
     void setIdProfesor(int pidProfesor) { idProfesor = pidProfesor; }
@@ -57,6 +56,6 @@ public:
         cout << "Nombre: " << nombre << endl;
         cout << "Apellido: " << apellido << endl;
         cout << "Correo electronico: " << correo << endl;
-        cout << "Progreso curso: " << progreso.getProgresoCurso() << "%" << endl;
+        cout << "Progreso curso: " << progreso << "%" << endl;
     }
 };
