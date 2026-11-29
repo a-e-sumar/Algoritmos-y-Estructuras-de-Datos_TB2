@@ -26,7 +26,7 @@ public:
         progreso = 0.0; // Cambiar despues de implementar ProgresoHashTable
     }
 
-    Estudiante(int pid, string pnombre, string papellido, string pcorreo, string pcontrasena, int pidProfesor, int pidCurso, double progresoCurso) // Cambiar despues de implementar ProgresoHashTable
+    Estudiante(int pid, string pnombre, string papellido, string pcorreo, string pcontrasena, int pidProfesor, int pidCurso, double progresoCurso = 0.0) // Cambiar despues de implementar ProgresoHashTable
         : Usuario(pid, 2, pnombre, papellido, pcorreo, pcontrasena) {
 
         idProfesor = pidProfesor;

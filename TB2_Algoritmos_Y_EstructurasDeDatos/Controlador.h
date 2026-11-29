@@ -37,10 +37,10 @@ public:
 			if (e != nullptr) {
 				RegistroProgreso registro;
 				registro.idEstudiante = id;
-				registro.progresoCurso = e->getProgreso().getProgresoCurso();
+				/*registro.progresoCurso = e->getProgreso().getProgresoCurso();
 				registro.progresoModulo = e->getProgreso().getProgresoModulo();
 				registro.progresoLeccion = e->getProgreso().getProgresoLeccion();
-				registro.progresoEjercicio = e->getProgreso().getProgresoEjercicio();
+				registro.progresoEjercicio = e->getProgreso().getProgresoEjercicio();*/
 				registros.push_back(registro);
 			}
 		}
@@ -57,10 +57,10 @@ public:
 		for (size_t i = 0; i < registros.size(); i++) {
 			Estudiante* e = estudiantesEstructura.getEstudiante(registros[i].idEstudiante);
 			if (e != nullptr) {
-				e->getProgreso().setProgresoCurso(registros[i].progresoCurso);
+				/*e->getProgreso().setProgresoCurso(registros[i].progresoCurso);
 				e->getProgreso().setProgresoModulo(registros[i].progresoModulo);
 				e->getProgreso().setProgresoLeccion(registros[i].progresoLeccion);
-				e->getProgreso().setProgresoEjercicio(registros[i].progresoEjercicio);
+				e->getProgreso().setProgresoEjercicio(registros[i].progresoEjercicio);*/
 			}
 		}
 	}

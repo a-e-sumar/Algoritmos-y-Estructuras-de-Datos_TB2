@@ -153,6 +153,7 @@
     <ClInclude Include="EstudianteHashTable.h" />
     <ClInclude Include="Evaluacion.h" />
     <ClInclude Include="Generador.h" />
+    <ClInclude Include="GestorArchivos.h" />
     <ClInclude Include="HistorialEjercicio.h" />
     <ClInclude Include="HistorialEvaluacion.h" />
     <ClInclude Include="JerarquiaCursoGrafo.h" />
