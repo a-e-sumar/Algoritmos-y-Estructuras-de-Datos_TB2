@@ -50,7 +50,7 @@ public:
     void mostrarHistorial() {
         cout << "\n=== Ejercicios completados: " << idsEjercicios.size() << " ===\n";
         for (size_t i = 0; i < idsEjercicios.size(); i++) {
-            cout << idsEjercicios[i] << " ";
+            cout << i + 1 << ". " << idsEjercicios[i] << endl;
         }
         cout << endl;
     }

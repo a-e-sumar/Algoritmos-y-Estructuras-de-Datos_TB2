@@ -105,6 +105,22 @@ public:
 		return registrado;
 	}
 	bool registrarEvaluacion(int idEvaluacion, int intentos = 1) { return historialEvaluaciones.registrar(idEvaluacion, intentos); }
+	void mostrar() {
+		cout << "\n=== Progreso del curso ===\n";
+		cout << "ID Estudiante: " << idEstudiante << endl << endl;
+		cout << "ID Curso: " << idCurso << "\t\tProgreso Curso: " << progresoCurso << "%" << "\tCantidad de Modulos: " << progresoModulos.size() << endl << endl;
+
+		for (int i = 0; i < progresoModulos.size(); i++) {
+			ProgresoModulo& modulo = progresoModulos[i];
+			cout << " - Modulo ID: " << modulo.id << "\tProgreso: " << modulo.progreso << "%\tTotal Lecciones: " << modulo.totalLecciones << endl;
+
+			for (int j = 0; j < modulo.progresoLecciones.size(); j++) {
+				ProgresoLeccion& leccion = modulo.progresoLecciones[j];
+				cout << "\t- Leccion ID: " << leccion.id << "\tProgreso: " << leccion.progreso << "%" << endl;
+			}
+			cout << endl;
+		}
+	}
 
 	void calcularVectores(const Jerarquia<NodoJerarquia>& jerarquia) {
 		progresoModulos.clear();

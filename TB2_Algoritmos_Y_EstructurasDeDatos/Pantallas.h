@@ -85,11 +85,10 @@ int pantallaEstudiante(string nombre) {
         cout << "1. Continuar curso" << endl;
         cout << "2. Ver progreso" << endl;
         cout << "3. Ver historial de ejercicios" << endl;
-        cout << "4. Ver historial de evaluaciones" << endl;
-        cout << "5. Cerrar sesion" << endl << endl;
+        cout << "4. Cerrar sesion" << endl << endl;
         cout << "Seleccione: ";
         cin >> opcion;
-    } while (opcion < 1 || opcion > 5);
+    } while (opcion < 1 || opcion > 4);
     return opcion;
 }
 
@@ -168,16 +167,6 @@ bool pantallaEvaluacion(string pregunta1, string pregunta2, string respuestaCorr
 
     pausarPantalla();
     return aprobado;
-}
-
-void pantallaProgreso(int progresoCurso, int progresoModulo, int progresoLeccion, int progresoEjercicio) {
-    limpiarPantalla();
-    encabezadoPantalla("MI PROGRESO");
-    cout << "Curso     : " << progresoCurso << " %" << endl;
-    cout << "Modulo    : " << progresoModulo << " %" << endl;
-    cout << "Leccion   : " << progresoLeccion << " %" << endl;
-    cout << "Ejercicio : " << progresoEjercicio << " %" << endl;
-    pausarPantalla();
 }
 
 void pantallaCierreSesion() {

@@ -607,16 +607,6 @@ void probarEjercicioCola() {
     cola2.encolar(1); // se puede reutilizar despues de vaciar
     if (cola2.getFrente() == nullptr || *cola2.getFrente() != 1 || cola2.getCantidad() != 1) vacia = false;
 
-    // Generica: tambien funciona con otros tipos de dato
-    EjercicioCola<string> palabras(vector<string>{ "uno", "dos" });
-    palabras.encolar("tres");
-    if (palabras.getCantidad() != 3) generica = false;
-    if (palabras.getFrente() == nullptr || *palabras.getFrente() != "uno") generica = false;
-    palabras.desencolar();
-    if (*palabras.getFrente() != "dos") generica = false;
-    palabras.vaciar();
-    if (palabras.estaVacia() == false || palabras.getFrente() != nullptr) generica = false;
-
     // Referencia: la funcion modifica la misma cola, no una copia
     EjercicioCola<int> pendientes(idsLeccion);
     resolverEjercicios(pendientes, 2);

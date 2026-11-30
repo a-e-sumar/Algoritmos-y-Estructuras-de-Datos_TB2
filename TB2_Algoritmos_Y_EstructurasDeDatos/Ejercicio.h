@@ -1,6 +1,7 @@
 #pragma once
 #include <string>
 #include <iostream>
+#include <cctype>
 using namespace std;
 
 class Ejercicio
@@ -40,7 +41,13 @@ public:
 
     // Metodos
     bool verificarRespuesta(string prespuestaEstudiante) { // Compara la respuesta del estudiante con la correcta
-        return prespuestaEstudiante == respuesta;
+        if (prespuestaEstudiante.size() != 1)
+            return false;
+
+        char respuestaEstudiante = toupper(prespuestaEstudiante[0]);
+        char respuestaCorrecta = toupper(respuesta[0]);
+
+        return respuestaEstudiante == respuestaCorrecta;
     }
 
     void mostrarEjercicio() {

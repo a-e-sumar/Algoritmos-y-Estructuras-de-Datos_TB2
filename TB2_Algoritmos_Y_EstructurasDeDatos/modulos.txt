@@ -2,13 +2,13 @@
 Aplicaciones
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
-A
 B
+A
 40001 30033 50001
 Resolucion de Problemas
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 ¿Qué es un requisito funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad\nC) Un tipo de red
-B
+A
 A
 40002 30090 50002
 Conceptos Basicos
@@ -26,7 +26,7 @@ A
 Fundamentos Teoricos
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es IaaS?\nA) Infraestructura como servicio: máquinas virtuales y redes\nB) Software como servicio\nC) Plataforma como servicio
-B
+A
 A
 40005 30077 50005
 Introduccion
@@ -50,13 +50,13 @@ B
 Herramientas
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una cola de prioridad?\nA) Una estructura que extrae el elemento de mayor prioridad\nB) Una cola FIFO\nC) Una pila LIFO
-B
+A
 A
 40009 30014 50009
 Herramientas
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
-Olivia
+A
 A
 40010 30002 50010
 Resolucion de Problemas
@@ -68,38 +68,38 @@ A
 Aplicaciones
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
-A
+B
 A
 40012 30052 50012
 Casos Practicos
 ¿Qué es la integración continua?\nA) Integrar cambios de código frecuentemente con pruebas automáticas\nB) Desplegar manualmente cada cambio\nC) Un tipo de base de datos
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 A
-B
+A
 40013 30056 50013
 Conceptos Basicos
 ¿Qué es un pull request?\nA) Una solicitud para revisar e integrar cambios\nB) Un tipo de commit\nC) Una rama de Git
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 A
-A
+B
 40014 30049 50014
 Resolucion de Problemas
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es un algoritmo de ordenamiento?\nA) Un procedimiento para ordenar elementos de una colección\nB) Un tipo de búsqueda\nC) Una estructura de datos
-B
+A
 A
 40015 30061 50015
 Casos Practicos
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 A
-A
+B
 40016 30062 50016
 Herramientas
 ¿Qué es un bug?\nA) Un error en el software\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 A
-A
+B
 40017 30050 50017
 Herramientas
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
@@ -122,8 +122,8 @@ A
 Herramientas
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
-B
-B
+A
+A
 40021 30031 50021
 Fundamentos Teoricos
 ¿Qué es un bug?\nA) Un error en el software\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
@@ -146,7 +146,7 @@ A
 Herramientas
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 ¿Qué es la cobertura de pruebas?\nA) El porcentaje de código cubierto por pruebas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
+A
 A
 40025 30093 50025
 Aplicaciones
@@ -170,8 +170,8 @@ A
 Proyecto Final
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 ¿Qué es la normalización?\nA) El proceso de organizar datos para reducir redundancia\nB) Un tipo de consulta\nC) Un algoritmo de ordenamiento
-B
-B
+A
+A
 40029 30016 50029
 Casos Practicos
 ¿Qué es el polimorfismo?\nA) La capacidad de un objeto de tomar varias formas\nB) La creación de múltiples clases\nC) La sobrecarga de constructores
@@ -182,7 +182,7 @@ A
 Fundamentos Teoricos
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es el DNS?\nA) El sistema que traduce nombres de dominio a direcciones IP\nB) Un protocolo de correo\nC) Un tipo de base de datos
-A
+B
 A
 40031 30047 50031
 Repaso Integral
@@ -207,19 +207,19 @@ Buenas Practicas
 ¿Qué es un chatbot?\nA) Un programa que simula conversación con un usuario\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 A
-A
+B
 40035 30055 50035
 Fundamentos Teoricos
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué es el aprendizaje supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje sin etiquetas\nC) Un tipo de red neuronal
-B
+A
 A
 40036 30000 50036
 Fundamentos Teoricos
 ¿Qué es exploración vs explotación?\nA) El dilema entre probar acciones nuevas o usar las conocidas\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 A
-B
+A
 40037 30093 50037
 Fundamentos Teoricos
 ¿Qué es una clave foránea?\nA) Un campo que identifica de forma única cada fila\nB) Un campo que referencia la clave primaria de otra tabla\nC) Un tipo de consulta
@@ -261,7 +261,7 @@ Proyecto Final
 ¿Qué es un ataque de phishing?\nA) Un engaño que suplanta identidad para robar datos\nB) Un ataque de fuerza bruta\nC) Un tipo de firewall
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 A
-B
+A
 40044 30084 50044
 Herramientas
 ¿Qué es una consulta SQL?\nA) Una instrucción para consultar o modificar datos\nB) Un tipo de tabla\nC) Un lenguaje de programación
@@ -272,7 +272,7 @@ A
 Resolucion de Problemas
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 ¿Qué es el procesamiento de lenguaje natural?\nA) El campo que estudia la interacción entre computadoras y lenguaje humano\nB) Un tipo de base de datos\nC) Un protocolo de red
-A
+B
 A
 40046 30049 50046
 Fundamentos Teoricos
@@ -302,8 +302,8 @@ A
 Proyecto Final
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
-B
-B
+A
+A
 40051 30010 50051
 Casos Practicos
 ¿Qué es un árbol binario?\nA) Un árbol donde cada nodo tiene como máximo dos hijos\nB) Un árbol con exactamente tres hijos\nC) Una lista doblemente enlazada
@@ -327,25 +327,25 @@ Repaso Integral
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 A
-A
+B
 40055 30002 50055
 Casos Practicos
 ¿Qué es el procesamiento de lenguaje natural?\nA) El campo que estudia la interacción entre computadoras y lenguaje humano\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una máscara de subred?\nA) Un número que indica qué parte de la IP pertenece a la red\nB) Un tipo de firewall\nC) Un protocolo de red
 A
-B
+A
 40056 30014 50056
 Herramientas
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es un entorno en RL?\nA) El contexto donde un agente actúa y recibe recompensas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
+A
 A
 40057 30002 50057
 Fundamentos Teoricos
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 A
-A
+B
 40058 30024 50058
 Proyecto Final
 ¿Qué es un requisito funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad\nC) Un tipo de red
@@ -363,7 +363,7 @@ Conceptos Basicos
 ¿Qué es un destructor?\nA) Un método que se ejecuta al crear un objeto\nB) Un método que se ejecuta al destruir un objeto\nC) Un constructor sobrecargado
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 B
-Liam
+A
 40061 30048 50061
 Buenas Practicas
 ¿Qué es un bug?\nA) Un error en el software\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
@@ -411,19 +411,19 @@ Fundamentos Teoricos
 ¿Qué es el patrón Factory?\nA) Un patrón que delega la creación de objetos a una fábrica\nB) Un patrón de herencia múltiple\nC) Un patrón de búsqueda
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-B
+A
 40069 30011 50069
 Buenas Practicas
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
-B
 A
+B
 40070 30088 50070
 Repaso Integral
 ¿Qué es una lista enlazada?\nA) Un arreglo de tamaño fijo\nB) Una estructura de nodos enlazados por punteros\nC) Una tabla hash
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 B
-Eliana
+A
 40071 30073 50071
 Fundamentos Teoricos
 ¿Qué es un dataset?\nA) Una colección de datos usada para entrenar o evaluar\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
@@ -435,7 +435,7 @@ Aplicaciones
 ¿Qué es la sobreescritura de métodos?\nA) Definir varios métodos con el mismo nombre\nB) Redefinir un método heredado en una subclase\nC) Crear un método abstracto
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 B
-B
+A
 40073 30064 50073
 Aplicaciones
 ¿Qué es la computación en la nube?\nA) El uso de recursos informáticos a través de internet\nB) Un tipo de red local\nC) Un lenguaje de programación
@@ -447,7 +447,7 @@ Herramientas
 ¿Qué es la validación cruzada?\nA) Una técnica para evaluar modelos dividiendo los datos en pliegues\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 A
-B
+A
 40075 30018 50075
 Resolucion de Problemas
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
@@ -476,7 +476,7 @@ A
 Introduccion
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué es la computación en la nube?\nA) El uso de recursos informáticos a través de internet\nB) Un tipo de red local\nC) Un lenguaje de programación
-B
+A
 A
 40080 30024 50080
 Fundamentos Teoricos
@@ -489,19 +489,19 @@ Buenas Practicas
 ¿Qué es la refactorización?\nA) Mejorar la estructura interna del código sin cambiar su comportamiento\nB) Agregar nuevas funcionalidades\nC) Eliminar código
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 A
-A
+B
 40082 30091 50082
 Resolucion de Problemas
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-Olivia
+A
 40083 30007 50083
 Buenas Practicas
 ¿Qué es una función de recompensa?\nA) Una función que indica la utilidad de una acción\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 A
-A
+B
 40084 30049 50084
 Aplicaciones
 ¿Qué es la notación Big-O?\nA) Una notación que describe el crecimiento asintótico de un algoritmo\nB) Un tipo de variable\nC) Una estructura de datos
@@ -530,19 +530,19 @@ A
 Proyecto Final
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
-A
 B
+A
 40089 30004 50089
 Buenas Practicas
 ¿Qué es el despliegue continuo?\nA) Desplegar automáticamente cada cambio que pasa las pruebas\nB) Integrar cambios manualmente\nC) Un tipo de red
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 A
-Liam
+A
 40090 30094 50090
 Buenas Practicas
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es Kanban?\nA) Un método visual de gestión de flujo de trabajo\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40091 30034 50091
 Casos Practicos
@@ -560,7 +560,7 @@ A
 Aplicaciones
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es la visión por computadora?\nA) El campo que permite a las máquinas interpretar imágenes\nB) Un tipo de base de datos\nC) Un protocolo de red
-Liam
+A
 A
 40094 30013 50094
 Fundamentos Teoricos
@@ -590,19 +590,19 @@ A
 Resolucion de Problemas
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un MDP?\nA) Un proceso de decisión de Markov\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
+A
 A
 40099 30010 50099
 Resolucion de Problemas
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el patrón Factory?\nA) Un patrón que delega la creación de objetos a una fábrica\nB) Un patrón de herencia múltiple\nC) Un patrón de búsqueda
-Noe
+A
 A
 40100 30056 50100
 Conceptos Basicos
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 ¿Qué es el patrón Observer?\nA) Un patrón donde los observadores reciben notificaciones de cambios\nB) Un patrón de creación\nC) Un patrón de ordenamiento
-B
+A
 A
 40101 30025 50101
 Aplicaciones
@@ -627,7 +627,7 @@ Introduccion
 ¿Qué es la búsqueda lineal?\nA) Recorrer elemento por elemento hasta encontrar el valor\nB) Dividir el arreglo a la mitad\nC) Usar una función hash
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-Eliana
+A
 40105 30061 50105
 Repaso Integral
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
@@ -639,7 +639,7 @@ Introduccion
 ¿Qué es MongoDB?\nA) Una base de datos NoSQL orientada a documentos\nB) Una base de datos relacional\nC) Un lenguaje de programación
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 A
-B
+A
 40107 30039 50107
 Introduccion
 ¿Qué es Docker?\nA) Una plataforma para crear y ejecutar contenedores\nB) Un lenguaje de programación\nC) Un tipo de base de datos
@@ -656,7 +656,7 @@ A
 Aplicaciones
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 ¿Qué es el manejo de excepciones?\nA) El mecanismo para capturar y manejar excepciones\nB) Un tipo de herencia\nC) Una técnica de ordenamiento
-B
+A
 A
 40110 30082 50110
 Repaso Integral
@@ -680,20 +680,20 @@ A
 Herramientas
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 ¿Qué es un problema NP?\nA) Un problema cuya solución se verifica en tiempo polinomial\nB) Un problema imposible de resolver\nC) Un problema lineal
-B
+A
 A
 40114 30073 50114
 Conceptos Basicos
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 ¿Qué es una interfaz?\nA) Una clase concreta\nB) Un contrato que define métodos sin implementación\nC) Un tipo de variable
-B
+A
 B
 40115 30086 50115
 Proyecto Final
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
-A
 B
+A
 40116 30060 50116
 Proyecto Final
 ¿Qué es una base de datos relacional?\nA) Una base de datos organizada en tablas con relaciones\nB) Una base de datos NoSQL\nC) Un tipo de archivo
@@ -716,14 +716,14 @@ A
 Proyecto Final
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 ¿Qué es Scrum?\nA) Un marco ágil con roles, eventos y artefactos\nB) Un tipo de base de datos\nC) Un lenguaje de programación
-B
+A
 A
 40120 30076 50120
 Herramientas
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
-A
-A
+B
+B
 40121 30028 50121
 Repaso Integral
 ¿Qué es la programación dinámica?\nA) Una técnica que resuelve problemas guardando subresultados\nB) Un paradigma orientado a objetos\nC) Un tipo de bucle
@@ -752,7 +752,7 @@ B
 Repaso Integral
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Qué es una petición GET?\nA) Una petición para obtener un recurso\nB) Una petición para crear datos\nC) Una petición para eliminar datos
-B
+A
 A
 40126 30017 50126
 Proyecto Final
@@ -776,14 +776,14 @@ B
 Resolucion de Problemas
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué es la visión por computadora?\nA) El campo que permite a las máquinas interpretar imágenes\nB) Un tipo de base de datos\nC) Un protocolo de red
-A
+B
 A
 40130 30050 50130
 Proyecto Final
 ¿Qué es un JOIN?\nA) Una operación que combina filas de dos o más tablas\nB) Un tipo de índice\nC) Una clave primaria
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 A
-B
+A
 40131 30039 50131
 Repaso Integral
 ¿Qué es la refactorización?\nA) Mejorar la estructura interna del código sin cambiar su comportamiento\nB) Agregar nuevas funcionalidades\nC) Eliminar código
@@ -800,7 +800,7 @@ B
 Repaso Integral
 ¿Qué es la normalización?\nA) El proceso de organizar datos para reducir redundancia\nB) Un tipo de consulta\nC) Un algoritmo de ordenamiento
 ¿Qué es una consulta SQL?\nA) Una instrucción para consultar o modificar datos\nB) Un tipo de tabla\nC) Un lenguaje de programación
-B
+A
 A
 40134 30073 50134
 Aplicaciones
@@ -812,7 +812,7 @@ A
 Proyecto Final
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
 ¿Qué es una API REST?\nA) Un estilo arquitectónico basado en recursos y métodos HTTP\nB) Un tipo de base de datos\nC) Un lenguaje de programación
-B
+A
 A
 40136 30026 50136
 Proyecto Final
@@ -831,12 +831,12 @@ Resolucion de Problemas
 ¿Qué es una métrica de evaluación?\nA) Una medida para evaluar el desempeño de un modelo\nB) Un tipo de dataset\nC) Un algoritmo de ordenamiento
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-Eliana
+A
 40139 30017 50139
 Resolucion de Problemas
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué es una clave primaria?\nA) Un campo que identifica de forma única cada fila\nB) Un campo que referencia otra tabla\nC) Un tipo de índice
-B
+A
 A
 40140 30014 50140
 Introduccion
@@ -849,13 +849,13 @@ Herramientas
 ¿Qué es la cobertura de pruebas?\nA) El porcentaje de código cubierto por pruebas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40142 30025 50142
 Proyecto Final
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
-Eliana
-B
+A
+A
 40143 30009 50143
 Resolucion de Problemas
 ¿Qué es IaaS?\nA) Infraestructura como servicio: máquinas virtuales y redes\nB) Software como servicio\nC) Plataforma como servicio
@@ -878,14 +878,14 @@ A
 Herramientas
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
-Noe
-B
+A
+A
 40147 30025 50147
 Repaso Integral
 ¿Qué es una consulta SQL?\nA) Una instrucción para consultar o modificar datos\nB) Un tipo de tabla\nC) Un lenguaje de programación
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 A
-B
+A
 40148 30041 50148
 Fundamentos Teoricos
 ¿Qué es un árbol de búsqueda binario?\nA) Un árbol donde los menores van a la izquierda y los mayores a la derecha\nB) Un árbol desbalanceado\nC) Un grafo dirigido
@@ -896,7 +896,7 @@ A
 Resolucion de Problemas
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 ¿Qué es el polimorfismo?\nA) La capacidad de un objeto de tomar varias formas\nB) La creación de múltiples clases\nC) La sobrecarga de constructores
-A
+B
 A
 40150 30005 50150
 Herramientas
@@ -909,19 +909,19 @@ Fundamentos Teoricos
 ¿Qué es NoSQL?\nA) Un tipo de base de datos no relacional\nB) Un lenguaje de consulta\nC) Un tipo de índice
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 A
-B
+A
 40152 30069 50152
 Aplicaciones
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 ¿Qué es un árbol binario?\nA) Un árbol donde cada nodo tiene como máximo dos hijos\nB) Un árbol con exactamente tres hijos\nC) Una lista doblemente enlazada
-B
+A
 A
 40153 30000 50153
 Aplicaciones
 ¿Qué es la ingeniería de software?\nA) La disciplina que aplica ingeniería al desarrollo de software\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 A
-B
+A
 40154 30017 50154
 Herramientas
 ¿Qué es el manejo de excepciones?\nA) El mecanismo para capturar y manejar excepciones\nB) Un tipo de herencia\nC) Una técnica de ordenamiento
@@ -939,12 +939,12 @@ Conceptos Basicos
 ¿Qué es Kubernetes?\nA) Un orquestador de contenedores a gran escala\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 A
-B
+A
 40157 30018 50157
 Aplicaciones
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 ¿Qué es NoSQL?\nA) Un tipo de base de datos no relacional\nB) Un lenguaje de consulta\nC) Un tipo de índice
-A
+B
 A
 40158 30094 50158
 Conceptos Basicos
@@ -968,8 +968,8 @@ A
 Casos Practicos
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
-Olivia
+A
+A
 40162 30039 50162
 Fundamentos Teoricos
 ¿Cuál es la diferencia entre variable y constante?\nA) La variable puede cambiar su valor, la constante no\nB) Son exactamente iguales\nC) La constante se usa solo en bucles
@@ -981,7 +981,7 @@ Proyecto Final
 ¿Qué es un product backlog?\nA) La lista priorizada de requisitos del producto\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 A
-A
+B
 40164 30085 50164
 Casos Practicos
 ¿Qué significa O(n)?\nA) El tiempo crece linealmente con la entrada\nB) El tiempo es constante\nC) El tiempo crece exponencialmente
@@ -1022,14 +1022,14 @@ A
 Conceptos Basicos
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un ataque DDoS?\nA) Un ataque que satura un servicio con tráfico masivo\nB) Un ataque de inyección SQL\nC) Un tipo de cifrado
-Eliana
+A
 A
 40171 30064 50171
 Repaso Integral
 ¿Qué es una API REST?\nA) Un estilo arquitectónico basado en recursos y métodos HTTP\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 A
-B
+A
 40172 30046 50172
 Casos Practicos
 ¿Qué es Kubernetes?\nA) Un orquestador de contenedores a gran escala\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -1046,8 +1046,8 @@ A
 Resolucion de Problemas
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
-B
-B
+A
+A
 40175 30095 50175
 Buenas Practicas
 ¿Qué es el despliegue continuo?\nA) Desplegar automáticamente cada cambio que pasa las pruebas\nB) Integrar cambios manualmente\nC) Un tipo de red
@@ -1059,30 +1059,30 @@ Aplicaciones
 ¿Qué es un árbol de búsqueda binario?\nA) Un árbol donde los menores van a la izquierda y los mayores a la derecha\nB) Un árbol desbalanceado\nC) Un grafo dirigido
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 A
-B
+A
 40177 30052 50177
 Proyecto Final
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 ¿Qué es un commit?\nA) Un registro de cambios en el repositorio\nB) Una rama de Git\nC) Un tipo de merge
-A
+B
 A
 40178 30008 50178
 Repaso Integral
 ¿Qué es un puntero?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable\nC) Un tipo de arreglo
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 A
-A
+B
 40179 30069 50179
 Aplicaciones
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
-B
-B
+A
+A
 40180 30094 50180
 Fundamentos Teoricos
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es la división y conquista?\nA) Dividir el problema en subproblemas, resolverlos y combinarlos\nB) Elegir la mejor opción local\nC) Guardar subresultados
-B
+A
 A
 40181 30074 50181
 Repaso Integral
@@ -1094,7 +1094,7 @@ A
 Proyecto Final
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 ¿Qué es NoSQL?\nA) Un tipo de base de datos no relacional\nB) Un lenguaje de consulta\nC) Un tipo de índice
-B
+A
 A
 40183 30084 50183
 Introduccion
@@ -1118,13 +1118,13 @@ A
 Herramientas
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué es un requisito funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad\nC) Un tipo de red
-B
+A
 A
 40187 30052 50187
 Fundamentos Teoricos
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Qué es el patrón Observer?\nA) Un patrón donde los observadores reciben notificaciones de cambios\nB) Un patrón de creación\nC) Un patrón de ordenamiento
-B
+A
 A
 40188 30028 50188
 Conceptos Basicos
@@ -1154,7 +1154,7 @@ A
 Fundamentos Teoricos
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es el patrón Singleton?\nA) Un patrón que garantiza una única instancia de una clase\nB) Un patrón que crea múltiples objetos\nC) Un patrón de ordenamiento
-Olivia
+A
 A
 40193 30046 50193
 Casos Practicos
@@ -1173,7 +1173,7 @@ Introduccion
 ¿Qué es un chatbot?\nA) Un programa que simula conversación con un usuario\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 A
-A
+B
 40196 30060 50196
 Repaso Integral
 ¿Qué es el principio SOLID?\nA) Cinco principios de diseño orientado a objetos\nB) Un tipo de base de datos\nC) Un algoritmo de ordenamiento
@@ -1191,13 +1191,13 @@ Proyecto Final
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 A
-B
+A
 40199 30089 50199
 Proyecto Final
 ¿Qué es una función hash?\nA) Una función que transforma datos en un valor de longitud fija\nB) Un tipo de cifrado simétrico\nC) Un protocolo de red
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 A
-A
+B
 40200 30066 50200
 Herramientas
 ¿Cómo funciona el ordenamiento burbuja?\nA) Compara pares adyacentes e intercambia hasta ordenar\nB) Divide el arreglo a la mitad\nC) Usa una función hash
@@ -1208,7 +1208,7 @@ A
 Conceptos Basicos
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 ¿Qué es Docker?\nA) Una plataforma para crear y ejecutar contenedores\nB) Un lenguaje de programación\nC) Un tipo de base de datos
-A
+B
 A
 40202 30061 50202
 Repaso Integral
@@ -1226,7 +1226,7 @@ A
 Proyecto Final
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es una retrospectiva?\nA) Una reunión para reflexionar sobre el sprint\nB) Un tipo de base de datos\nC) Un lenguaje de programación
-Liam
+A
 A
 40205 30004 50205
 Proyecto Final
@@ -1244,7 +1244,7 @@ B
 Aplicaciones
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el DNS?\nA) El sistema que traduce nombres de dominio a direcciones IP\nB) Un protocolo de correo\nC) Un tipo de base de datos
-Noe
+A
 A
 40208 30009 50208
 Repaso Integral
@@ -1257,13 +1257,13 @@ Buenas Practicas
 ¿Qué es un objeto?\nA) Una instancia de una clase\nB) Una plantilla de código\nC) Un método estático
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 A
-B
+A
 40210 30001 50210
 Proyecto Final
 ¿Qué es HTTP?\nA) El protocolo de transferencia de hipertexto\nB) Un lenguaje de marcado\nC) Un tipo de base de datos
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 A
-A
+B
 40211 30099 50211
 Proyecto Final
 ¿Qué es el patrón Singleton?\nA) Un patrón que garantiza una única instancia de una clase\nB) Un patrón que crea múltiples objetos\nC) Un patrón de ordenamiento
@@ -1298,14 +1298,14 @@ A
 Aplicaciones
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
-B
-B
+A
+A
 40217 30075 50217
 Fundamentos Teoricos
 ¿Qué es el sesgo algorítmico?\nA) La tendencia de un modelo a favorecer ciertos grupos\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 A
-B
+A
 40218 30077 50218
 Repaso Integral
 ¿Qué es un test unitario?\nA) Una prueba que verifica una unidad pequeña de código\nB) Una prueba de integración\nC) Una prueba de carga
@@ -1323,7 +1323,7 @@ Introduccion
 ¿Qué es un arreglo unidimensional?\nA) Una colección de elementos del mismo tipo accesibles por índice\nB) Una tabla con filas y columnas\nC) Un puntero doble
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-B
+A
 40221 30075 50221
 Introduccion
 ¿Qué es la integración continua?\nA) Integrar cambios de código frecuentemente con pruebas automáticas\nB) Desplegar manualmente cada cambio\nC) Un tipo de base de datos
@@ -1340,13 +1340,13 @@ A
 Fundamentos Teoricos
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
-B
+A
+A
 40224 30062 50224
 Aplicaciones
 ¿Qué es la normalización?\nA) El proceso de organizar datos para reducir redundancia\nB) Un tipo de consulta\nC) Un algoritmo de ordenamiento
 ¿Qué es el principio SOLID?\nA) Cinco principios de diseño orientado a objetos\nB) Un tipo de base de datos\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40225 30061 50225
 Repaso Integral
@@ -1359,13 +1359,13 @@ Resolucion de Problemas
 ¿Qué es un MDP?\nA) Un proceso de decisión de Markov\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 A
-B
+A
 40227 30003 50227
 Proyecto Final
 ¿Qué es la búsqueda binaria?\nA) Recorrer elemento por elemento\nB) Buscar en un arreglo ordenado dividiendo el espacio a la mitad\nC) Ordenar el arreglo antes de buscar
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 B
-A
+B
 40228 30081 50228
 Repaso Integral
 ¿Qué es el manejo de excepciones?\nA) El mecanismo para capturar y manejar excepciones\nB) Un tipo de herencia\nC) Una técnica de ordenamiento
@@ -1377,7 +1377,7 @@ Aplicaciones
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 A
-B
+A
 40230 30058 50230
 Fundamentos Teoricos
 ¿Qué es la visión por computadora?\nA) El campo que permite a las máquinas interpretar imágenes\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -1394,7 +1394,7 @@ A
 Buenas Practicas
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 ¿Qué es una función hash?\nA) Una función que transforma datos en un valor de longitud fija\nB) Un tipo de cifrado simétrico\nC) Un protocolo de red
-A
+B
 A
 40233 30054 50233
 Resolucion de Problemas
@@ -1442,7 +1442,7 @@ A
 Casos Practicos
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Qué es un algoritmo genético?\nA) Un algoritmo inspirado en la evolución biológica\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40241 30099 50241
 Buenas Practicas
@@ -1454,14 +1454,14 @@ A
 Proyecto Final
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué es la recursividad?\nA) Una técnica donde una función se llama a sí misma\nB) Un tipo de bucle infinito\nC) Una forma de declarar variables
-B
+A
 A
 40243 30025 50243
 Repaso Integral
 ¿Qué es el cifrado simétrico?\nA) Un cifrado que usa la misma clave para cifrar y descifrar\nB) Un cifrado con clave pública y privada\nC) Un tipo de hash
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 A
-B
+A
 40244 30003 50244
 Casos Practicos
 ¿Qué es una lista enlazada?\nA) Un arreglo de tamaño fijo\nB) Una estructura de nodos enlazados por punteros\nC) Una tabla hash
@@ -1478,7 +1478,7 @@ A
 Casos Practicos
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Qué significa O(log n)?\nA) El tiempo crece logarítmicamente con la entrada\nB) El tiempo crece cuadráticamente\nC) El tiempo es constante
-B
+A
 A
 40247 30089 50247
 Aplicaciones
@@ -1527,7 +1527,7 @@ Aplicaciones
 ¿Qué es una función hash?\nA) Una función que transforma datos en un valor de longitud fija\nB) Un tipo de cifrado simétrico\nC) Un protocolo de red
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 A
-A
+B
 40255 30077 50255
 Herramientas
 ¿Qué es un agente inteligente?\nA) Una entidad que percibe su entorno y actúa en él\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -1538,7 +1538,7 @@ A
 Proyecto Final
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
-B
+A
 A
 40257 30070 50257
 Herramientas
@@ -1556,25 +1556,25 @@ A
 Casos Practicos
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es un merge?\nA) La integración de cambios de una rama en otra\nB) Un tipo de commit\nC) Una rama
-A
+B
 A
 40260 30051 50260
 Resolucion de Problemas
 ¿Cómo funciona mergesort?\nA) Divide el arreglo, ordena cada mitad y las fusiona\nB) Elige un pivote\nC) Compara pares adyacentes
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 A
-B
+A
 40261 30019 50261
 Introduccion
 ¿Qué es la búsqueda en profundidad?\nA) Un recorrido que explora lo más profundo posible antes de retroceder\nB) Un recorrido por niveles\nC) Una búsqueda binaria
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 A
-A
+B
 40262 30035 50262
 Introduccion
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 ¿Qué es un arreglo unidimensional?\nA) Una colección de elementos del mismo tipo accesibles por índice\nB) Una tabla con filas y columnas\nC) Un puntero doble
-B
+A
 A
 40263 30031 50263
 Fundamentos Teoricos
@@ -1622,7 +1622,7 @@ A
 Conceptos Basicos
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué diferencia hay entre pila y cola?\nA) La pila es FIFO y la cola LIFO\nB) La pila es LIFO y la cola FIFO\nC) Ambas son LIFO
-B
+A
 B
 40271 30094 50271
 Repaso Integral
@@ -1634,32 +1634,32 @@ A
 Resolucion de Problemas
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
+B
 A
-Olivia
 40273 30010 50273
 Casos Practicos
 ¿Qué es una tabla hash?\nA) Una estructura que asocia claves a valores mediante una función hash\nB) Una lista ordenada\nC) Un árbol de búsqueda
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 A
-B
+A
 40274 30042 50274
 Repaso Integral
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es MongoDB?\nA) Una base de datos NoSQL orientada a documentos\nB) Una base de datos relacional\nC) Un lenguaje de programación
-Eliana
+A
 A
 40275 30060 50275
 Repaso Integral
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 ¿Qué es una metodología ágil?\nA) Un enfoque iterativo e incremental de desarrollo\nB) Un tipo de red neuronal\nC) Un protocolo de red
-A
+B
 A
 40276 30032 50276
 Aplicaciones
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 A
-Noe
+A
 40277 30052 50277
 Introduccion
 ¿Qué es Kanban?\nA) Un método visual de gestión de flujo de trabajo\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -1676,7 +1676,7 @@ A
 Aplicaciones
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 ¿Qué es exploración vs explotación?\nA) El dilema entre probar acciones nuevas o usar las conocidas\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
-A
+B
 A
 40280 30015 50280
 Introduccion
@@ -1688,8 +1688,8 @@ A
 Herramientas
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
-B
-B
+A
+A
 40282 30068 50282
 Aplicaciones
 ¿Qué es IaaS?\nA) Infraestructura como servicio: máquinas virtuales y redes\nB) Software como servicio\nC) Plataforma como servicio
@@ -1701,31 +1701,31 @@ Repaso Integral
 ¿Qué es una tabla hash?\nA) Una estructura que asocia claves a valores mediante una función hash\nB) Una lista ordenada\nC) Un árbol de búsqueda
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 A
-B
+A
 40284 30018 50284
 Introduccion
 ¿Qué es la integración continua?\nA) Integrar cambios de código frecuentemente con pruebas automáticas\nB) Desplegar manualmente cada cambio\nC) Un tipo de base de datos
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 A
-B
+A
 40285 30032 50285
 Herramientas
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
-B
 A
+B
 40286 30095 50286
 Aplicaciones
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
-A
-A
+B
+B
 40287 30085 50287
 Casos Practicos
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
-B
+A
+A
 40288 30041 50288
 Proyecto Final
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
@@ -1748,7 +1748,7 @@ A
 Casos Practicos
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 ¿Qué es un microservicio?\nA) Un servicio pequeño e independiente desplegable\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
+A
 A
 40292 30006 50292
 Repaso Integral
@@ -1760,14 +1760,14 @@ A
 Resolucion de Problemas
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 ¿Qué es un constructor?\nA) Un método que se ejecuta al crear un objeto\nB) Un método que destruye un objeto\nC) Un método estático
-A
+B
 A
 40294 30089 50294
 Resolucion de Problemas
 ¿Qué es el sesgo algorítmico?\nA) La tendencia de un modelo a favorecer ciertos grupos\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40295 30048 50295
 Casos Practicos
 ¿Qué significa O(n)?\nA) El tiempo crece linealmente con la entrada\nB) El tiempo es constante\nC) El tiempo crece exponencialmente
@@ -1784,7 +1784,7 @@ A
 Conceptos Basicos
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 ¿Qué es MongoDB?\nA) Una base de datos NoSQL orientada a documentos\nB) Una base de datos relacional\nC) Un lenguaje de programación
-B
+A
 A
 40298 30094 50298
 Repaso Integral
@@ -1796,7 +1796,7 @@ A
 Fundamentos Teoricos
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 ¿Qué es un product backlog?\nA) La lista priorizada de requisitos del producto\nB) Un tipo de base de datos\nC) Un lenguaje de programación
-B
+A
 A
 40300 30092 50300
 Resolucion de Problemas
@@ -1886,8 +1886,8 @@ A
 Casos Practicos
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 ¿Qué es una máscara de subred?\nA) Un número que indica qué parte de la IP pertenece a la red\nB) Un tipo de firewall\nC) Un protocolo de red
-B
-B
+A
+A
 40315 30044 50315
 Resolucion de Problemas
 ¿Qué es el aprendizaje supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje sin etiquetas\nC) Un tipo de red neuronal
@@ -1898,13 +1898,13 @@ A
 Fundamentos Teoricos
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
-B
-B
+A
+A
 40317 30052 50317
 Introduccion
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 ¿Qué es un dataset?\nA) Una colección de datos usada para entrenar o evaluar\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
+A
 A
 40318 30005 50318
 Resolucion de Problemas
@@ -1952,14 +1952,14 @@ A
 Casos Practicos
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué diferencia hay entre pila y cola?\nA) La pila es FIFO y la cola LIFO\nB) La pila es LIFO y la cola FIFO\nC) Ambas son LIFO
-A
+B
 B
 40326 30004 50326
 Repaso Integral
 ¿Qué es una dirección IP?\nA) Un identificador numérico único de un dispositivo en una red\nB) Un tipo de variable\nC) Un protocolo de aplicación
 ¿Qué es la normalización?\nA) El proceso de organizar datos para reducir redundancia\nB) Un tipo de consulta\nC) Un algoritmo de ordenamiento
 A
-B
+A
 40327 30045 50327
 Resolucion de Problemas
 ¿Qué es la ética en IA?\nA) El estudio de los impactos morales de la IA\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -1983,18 +1983,18 @@ Fundamentos Teoricos
 ¿Qué es un árbol de búsqueda binario?\nA) Un árbol donde los menores van a la izquierda y los mayores a la derecha\nB) Un árbol desbalanceado\nC) Un grafo dirigido
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 A
-B
+A
 40331 30099 50331
 Herramientas
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 ¿Qué es HTTPS?\nA) HTTP sobre TLS, que cifra la comunicación\nB) Un protocolo sin cifrado\nC) Un tipo de base de datos
-A
+B
 A
 40332 30001 50332
 Buenas Practicas
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 ¿Cómo funciona quicksort?\nA) Elige un pivote y particiona el arreglo recursivamente\nB) Compara pares adyacentes\nC) Fusiona dos mitades ordenadas
-A
+B
 A
 40333 30096 50333
 Introduccion
@@ -2007,7 +2007,7 @@ Casos Practicos
 ¿Qué es el ciclo de vida del software?\nA) El conjunto de fases por las que pasa un software\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 A
-B
+A
 40335 30083 50335
 Proyecto Final
 ¿Qué es un pull request?\nA) Una solicitud para revisar e integrar cambios\nB) Un tipo de commit\nC) Una rama de Git
@@ -2019,7 +2019,7 @@ Introduccion
 ¿Qué es exploración vs explotación?\nA) El dilema entre probar acciones nuevas o usar las conocidas\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 A
-B
+A
 40337 30019 50337
 Proyecto Final
 ¿Qué es HTTPS?\nA) HTTP sobre TLS, que cifra la comunicación\nB) Un protocolo sin cifrado\nC) Un tipo de base de datos
@@ -2049,7 +2049,7 @@ Aplicaciones
 ¿Qué es NoSQL?\nA) Un tipo de base de datos no relacional\nB) Un lenguaje de consulta\nC) Un tipo de índice
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40342 30076 50342
 Fundamentos Teoricos
 ¿Qué es la deuda técnica?\nA) El costo acumulado de decisiones de diseño subóptimas\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
@@ -2067,13 +2067,13 @@ Buenas Practicas
 ¿Qué es un test unitario?\nA) Una prueba que verifica una unidad pequeña de código\nB) Una prueba de integración\nC) Una prueba de carga
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-Olivia
+A
 40345 30087 50345
 Aplicaciones
 ¿Qué es un pull request?\nA) Una solicitud para revisar e integrar cambios\nB) Un tipo de commit\nC) Una rama de Git
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 A
-B
+A
 40346 30020 50346
 Conceptos Basicos
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
@@ -2085,7 +2085,7 @@ Introduccion
 ¿Cómo funciona mergesort?\nA) Divide el arreglo, ordena cada mitad y las fusiona\nB) Elige un pivote\nC) Compara pares adyacentes
 ¿Qué es una máscara de subred?\nA) Un número que indica qué parte de la IP pertenece a la red\nB) Un tipo de firewall\nC) Un protocolo de red
 A
-B
+A
 40348 30052 50348
 Introduccion
 ¿Qué es el sesgo algorítmico?\nA) La tendencia de un modelo a favorecer ciertos grupos\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
@@ -2115,13 +2115,13 @@ Conceptos Basicos
 ¿Qué es HTTP?\nA) El protocolo de transferencia de hipertexto\nB) Un lenguaje de marcado\nC) Un tipo de base de datos
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-B
+A
 40353 30073 50353
 Proyecto Final
 ¿Qué es una clase?\nA) Una instancia de un objeto\nB) Una plantilla que define atributos y métodos\nC) Un tipo de variable
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 B
-B
+A
 40354 30017 50354
 Herramientas
 ¿Qué es un arreglo unidimensional?\nA) Una colección de elementos del mismo tipo accesibles por índice\nB) Una tabla con filas y columnas\nC) Un puntero doble
@@ -2132,14 +2132,14 @@ A
 Repaso Integral
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 ¿Qué es una clase abstracta?\nA) Una clase que no puede instanciarse directamente\nB) Una clase con solo atributos públicos\nC) Una clase final
-B
+A
 A
 40356 30090 50356
 Resolucion de Problemas
 ¿Qué es un patrón de diseño?\nA) Una solución reutilizable a un problema común de diseño\nB) Un tipo de variable\nC) Un lenguaje de programación
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 A
-B
+A
 40357 30034 50357
 Conceptos Basicos
 ¿Qué es un recorrido BFS?\nA) Un recorrido en profundidad\nB) Un recorrido por niveles usando una cola\nC) Un recorrido aleatorio
@@ -2150,13 +2150,13 @@ B
 Herramientas
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
-B
+A
 A
 40359 30000 50359
 Casos Practicos
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
 ¿Qué es el patrón Singleton?\nA) Un patrón que garantiza una única instancia de una clase\nB) Un patrón que crea múltiples objetos\nC) Un patrón de ordenamiento
-B
+A
 A
 40360 30035 50360
 Resolucion de Problemas
@@ -2175,7 +2175,7 @@ Aplicaciones
 ¿Qué es un entorno en RL?\nA) El contexto donde un agente actúa y recibe recompensas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 A
-A
+B
 40363 30016 50363
 Fundamentos Teoricos
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
@@ -2186,7 +2186,7 @@ A
 Introduccion
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un algoritmo greedy?\nA) Una estrategia que elige la mejor opción local en cada paso\nB) Un algoritmo que prueba todas las opciones\nC) Un algoritmo de búsqueda binaria
-B
+A
 A
 40365 30067 50365
 Resolucion de Problemas
@@ -2199,12 +2199,12 @@ Casos Practicos
 ¿Qué es una interfaz?\nA) Una clase concreta\nB) Un contrato que define métodos sin implementación\nC) Un tipo de variable
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 B
-A
+B
 40367 30043 50367
 Proyecto Final
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 ¿Qué es una función hash?\nA) Una función que transforma datos en un valor de longitud fija\nB) Un tipo de cifrado simétrico\nC) Un protocolo de red
-A
+B
 A
 40368 30036 50368
 Repaso Integral
@@ -2229,7 +2229,7 @@ Casos Practicos
 ¿Qué es un dataset?\nA) Una colección de datos usada para entrenar o evaluar\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es PaaS?\nA) Infraestructura como servicio\nB) Plataforma como servicio: entornos de despliegue gestionados\nC) Software como servicio
 A
-A
+B
 40372 30095 50372
 Fundamentos Teoricos
 ¿Qué es la notación Big-O?\nA) Una notación que describe el crecimiento asintótico de un algoritmo\nB) Un tipo de variable\nC) Una estructura de datos
@@ -2240,8 +2240,8 @@ A
 Proyecto Final
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
-A
 B
+A
 40374 30018 50374
 Conceptos Basicos
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
@@ -2312,7 +2312,7 @@ A
 Resolucion de Problemas
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es un agente inteligente?\nA) Una entidad que percibe su entorno y actúa en él\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40386 30065 50386
 Introduccion
@@ -2325,7 +2325,7 @@ Introduccion
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 A
-A
+B
 40388 30060 50388
 Conceptos Basicos
 ¿Qué es la búsqueda binaria?\nA) Recorrer elemento por elemento\nB) Buscar en un arreglo ordenado dividiendo el espacio a la mitad\nC) Ordenar el arreglo antes de buscar
@@ -2360,14 +2360,14 @@ A
 Herramientas
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es una retrospectiva?\nA) Una reunión para reflexionar sobre el sprint\nB) Un tipo de base de datos\nC) Un lenguaje de programación
-Noe
+A
 A
 40394 30004 50394
 Introduccion
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
-Eliana
+A
+A
 40395 30086 50395
 Resolucion de Problemas
 ¿Qué es un diagrama UML?\nA) Un lenguaje de modelado visual de sistemas\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -2390,8 +2390,8 @@ A
 Proyecto Final
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
-B
+A
+A
 40399 30083 50399
 Conceptos Basicos
 ¿Qué es un recorrido DFS?\nA) Un recorrido por niveles\nB) Un recorrido en profundidad usando recursión o pila\nC) Un recorrido ordenado
@@ -2420,7 +2420,7 @@ A
 Buenas Practicas
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es la búsqueda en profundidad?\nA) Un recorrido que explora lo más profundo posible antes de retroceder\nB) Un recorrido por niveles\nC) Una búsqueda binaria
-B
+A
 A
 40404 30063 50404
 Repaso Integral
@@ -2432,14 +2432,14 @@ A
 Casos Practicos
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
-A
+B
 A
 40406 30058 50406
 Fundamentos Teoricos
 ¿Qué es el manejo de excepciones?\nA) El mecanismo para capturar y manejar excepciones\nB) Un tipo de herencia\nC) Una técnica de ordenamiento
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 A
-A
+B
 40407 30097 50407
 Proyecto Final
 ¿Qué es el despliegue continuo?\nA) Desplegar automáticamente cada cambio que pasa las pruebas\nB) Integrar cambios manualmente\nC) Un tipo de red
@@ -2451,7 +2451,7 @@ Introduccion
 ¿Qué es un patrón de diseño?\nA) Una solución reutilizable a un problema común de diseño\nB) Un tipo de variable\nC) Un lenguaje de programación
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 A
-B
+A
 40409 30078 50409
 Introduccion
 ¿Qué es el procesamiento de lenguaje natural?\nA) El campo que estudia la interacción entre computadoras y lenguaje humano\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -2468,14 +2468,14 @@ A
 Resolucion de Problemas
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 ¿Qué es ACID?\nA) Propiedades de atomicidad, consistencia, aislamiento y durabilidad\nB) Un tipo de base de datos NoSQL\nC) Un lenguaje de consulta
-B
+A
 A
 40412 30070 50412
 Herramientas
 ¿Qué es la búsqueda lineal?\nA) Recorrer elemento por elemento hasta encontrar el valor\nB) Dividir el arreglo a la mitad\nC) Usar una función hash
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 A
-B
+A
 40413 30057 50413
 Proyecto Final
 ¿Qué es un daily standup?\nA) Una reunión diaria breve del equipo\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -2505,7 +2505,7 @@ Proyecto Final
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
 ¿Qué es PaaS?\nA) Infraestructura como servicio\nB) Plataforma como servicio: entornos de despliegue gestionados\nC) Software como servicio
 A
-A
+B
 40418 30003 50418
 Introduccion
 ¿Qué es un patrón de diseño?\nA) Una solución reutilizable a un problema común de diseño\nB) Un tipo de variable\nC) Un lenguaje de programación
@@ -2517,7 +2517,7 @@ Introduccion
 ¿Qué es un bug?\nA) Un error en el software\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 A
-B
+A
 40420 30063 50420
 Proyecto Final
 ¿Qué es la búsqueda lineal?\nA) Recorrer elemento por elemento hasta encontrar el valor\nB) Dividir el arreglo a la mitad\nC) Usar una función hash
@@ -2535,7 +2535,7 @@ Resolucion de Problemas
 ¿Qué es IaaS?\nA) Infraestructura como servicio: máquinas virtuales y redes\nB) Software como servicio\nC) Plataforma como servicio
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 A
-B
+A
 40423 30036 50423
 Introduccion
 ¿Qué es un merge?\nA) La integración de cambios de una rama en otra\nB) Un tipo de commit\nC) Una rama
@@ -2547,7 +2547,7 @@ Repaso Integral
 ¿Qué es un algoritmo greedy?\nA) Una estrategia que elige la mejor opción local en cada paso\nB) Un algoritmo que prueba todas las opciones\nC) Un algoritmo de búsqueda binaria
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 A
-B
+A
 40425 30052 50425
 Aplicaciones
 ¿Qué es un recorrido DFS?\nA) Un recorrido por niveles\nB) Un recorrido en profundidad usando recursión o pila\nC) Un recorrido ordenado
@@ -2559,19 +2559,19 @@ Casos Practicos
 ¿Qué es el despliegue continuo?\nA) Desplegar automáticamente cada cambio que pasa las pruebas\nB) Integrar cambios manualmente\nC) Un tipo de red
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 A
-A
+B
 40427 30021 50427
 Resolucion de Problemas
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
-Liam
+A
+A
 40428 30022 50428
 Conceptos Basicos
 ¿Qué es una red neuronal?\nA) Un modelo inspirado en el cerebro con capas de neuronas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 A
-B
+A
 40429 30001 50429
 Introduccion
 ¿Qué es la encapsulación?\nA) Ocultar detalles internos y exponer solo lo necesario\nB) Heredar de otra clase\nC) Definir varios métodos con el mismo nombre
@@ -2601,7 +2601,7 @@ Repaso Integral
 ¿Qué es una consulta SQL?\nA) Una instrucción para consultar o modificar datos\nB) Un tipo de tabla\nC) Un lenguaje de programación
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 A
-A
+B
 40434 30071 50434
 Conceptos Basicos
 ¿Qué es la cobertura de pruebas?\nA) El porcentaje de código cubierto por pruebas\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -2654,7 +2654,7 @@ A
 Fundamentos Teoricos
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 ¿Qué es una métrica de evaluación?\nA) Una medida para evaluar el desempeño de un modelo\nB) Un tipo de dataset\nC) Un algoritmo de ordenamiento
-A
+B
 A
 40443 30005 50443
 Buenas Practicas
@@ -2673,7 +2673,7 @@ Resolucion de Problemas
 ¿Qué es el aprendizaje supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje sin etiquetas\nC) Un tipo de red neuronal
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40446 30022 50446
 Aplicaciones
 ¿Qué diferencia hay entre pila y cola?\nA) La pila es FIFO y la cola LIFO\nB) La pila es LIFO y la cola FIFO\nC) Ambas son LIFO
@@ -2684,8 +2684,8 @@ A
 Proyecto Final
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
-B
-B
+A
+A
 40448 30015 50448
 Herramientas
 ¿Qué es TCP?\nA) Un protocolo orientado a conexión y confiable\nB) Un protocolo no orientado a conexión\nC) Un tipo de base de datos
@@ -2714,13 +2714,13 @@ A
 Casos Practicos
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
-Noe
 A
+B
 40453 30075 50453
 Buenas Practicas
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Cuál es la diferencia entre variable y constante?\nA) La variable puede cambiar su valor, la constante no\nB) Son exactamente iguales\nC) La constante se usa solo en bucles
-B
+A
 A
 40454 30030 50454
 Resolucion de Problemas
@@ -2732,7 +2732,7 @@ A
 Fundamentos Teoricos
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es la refactorización?\nA) Mejorar la estructura interna del código sin cambiar su comportamiento\nB) Agregar nuevas funcionalidades\nC) Eliminar código
-Noe
+A
 A
 40456 30073 50456
 Casos Practicos
@@ -2769,7 +2769,7 @@ Casos Practicos
 ¿Qué es un test unitario?\nA) Una prueba que verifica una unidad pequeña de código\nB) Una prueba de integración\nC) Una prueba de carga
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 A
-Liam
+A
 40462 30083 50462
 Buenas Practicas
 ¿Para qué sirve un bucle for?\nA) Para declarar variables\nB) Para repetir un bloque un número conocido de veces\nC) Para definir funciones
@@ -2822,26 +2822,26 @@ A
 Buenas Practicas
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 ¿Qué es un chatbot?\nA) Un programa que simula conversación con un usuario\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
+A
 A
 40471 30024 50471
 Casos Practicos
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué es una estructura de datos?\nA) Un tipo de base de datos\nB) Una forma de organizar datos en memoria\nC) Un paradigma de programación
-B
+A
 B
 40472 30045 50472
 Proyecto Final
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué es un ataque de phishing?\nA) Un engaño que suplanta identidad para robar datos\nB) Un ataque de fuerza bruta\nC) Un tipo de firewall
-A
+B
 A
 40473 30002 50473
 Conceptos Basicos
 ¿Qué es un ataque de phishing?\nA) Un engaño que suplanta identidad para robar datos\nB) Un ataque de fuerza bruta\nC) Un tipo de firewall
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 A
-B
+A
 40474 30054 50474
 Resolucion de Problemas
 ¿Qué es el sesgo algorítmico?\nA) La tendencia de un modelo a favorecer ciertos grupos\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
@@ -2858,7 +2858,7 @@ B
 Casos Practicos
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es un diagrama UML?\nA) Un lenguaje de modelado visual de sistemas\nB) Un tipo de base de datos\nC) Un protocolo de red
-A
+B
 A
 40477 30086 50477
 Buenas Practicas
@@ -2883,7 +2883,7 @@ Fundamentos Teoricos
 ¿Cómo funciona mergesort?\nA) Divide el arreglo, ordena cada mitad y las fusiona\nB) Elige un pivote\nC) Compara pares adyacentes
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 A
-B
+A
 40481 30038 50481
 Casos Practicos
 ¿Qué es un recorrido DFS?\nA) Un recorrido por niveles\nB) Un recorrido en profundidad usando recursión o pila\nC) Un recorrido ordenado
@@ -2906,7 +2906,7 @@ A
 Herramientas
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 ¿Qué es un caso de uso?\nA) Una descripción de interacción entre actor y sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
+A
 A
 40485 30021 50485
 Resolucion de Problemas
@@ -2919,7 +2919,7 @@ Fundamentos Teoricos
 ¿Qué es una clase abstracta?\nA) Una clase que no puede instanciarse directamente\nB) Una clase con solo atributos públicos\nC) Una clase final
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-Eliana
+A
 40487 30016 50487
 Repaso Integral
 ¿Qué es un monolito?\nA) Una aplicación construida como una sola unidad\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -2948,7 +2948,7 @@ B
 Herramientas
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 ¿Qué es la encapsulación?\nA) Ocultar detalles internos y exponer solo lo necesario\nB) Heredar de otra clase\nC) Definir varios métodos con el mismo nombre
-A
+B
 A
 40492 30037 50492
 Buenas Practicas
@@ -2967,7 +2967,7 @@ Herramientas
 ¿Qué es un dataset?\nA) Una colección de datos usada para entrenar o evaluar\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 A
-A
+B
 40495 30088 50495
 Proyecto Final
 ¿Qué es la recursividad?\nA) Una técnica donde una función se llama a sí misma\nB) Un tipo de bucle infinito\nC) Una forma de declarar variables
@@ -2985,7 +2985,7 @@ Buenas Practicas
 ¿Qué es un bug?\nA) Un error en el software\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 A
-B
+A
 40498 30014 50498
 Repaso Integral
 ¿Qué es la división y conquista?\nA) Dividir el problema en subproblemas, resolverlos y combinarlos\nB) Elegir la mejor opción local\nC) Guardar subresultados
@@ -2996,7 +2996,7 @@ A
 Resolucion de Problemas
 ¿Qué es PaaS?\nA) Infraestructura como servicio\nB) Plataforma como servicio: entornos de despliegue gestionados\nC) Software como servicio
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
-A
+B
 A
 40500 30034 50500
 Herramientas
@@ -3008,7 +3008,7 @@ A
 Conceptos Basicos
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es una consulta SQL?\nA) Una instrucción para consultar o modificar datos\nB) Un tipo de tabla\nC) Un lenguaje de programación
-B
+A
 A
 40502 30058 50502
 Introduccion
@@ -3027,7 +3027,7 @@ Casos Practicos
 ¿Qué es una clase?\nA) Una instancia de un objeto\nB) Una plantilla que define atributos y métodos\nC) Un tipo de variable
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 B
-B
+A
 40505 30013 50505
 Buenas Practicas
 ¿Qué es un sprint?\nA) Un periodo fijo de trabajo en Scrum\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -3038,8 +3038,8 @@ A
 Resolucion de Problemas
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
-A
 B
+A
 40507 30087 50507
 Aplicaciones
 ¿Qué es Docker?\nA) Una plataforma para crear y ejecutar contenedores\nB) Un lenguaje de programación\nC) Un tipo de base de datos
@@ -3062,7 +3062,7 @@ A
 Casos Practicos
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es el despliegue continuo?\nA) Desplegar automáticamente cada cambio que pasa las pruebas\nB) Integrar cambios manualmente\nC) Un tipo de red
-Eliana
+A
 A
 40511 30063 50511
 Casos Practicos
@@ -3080,8 +3080,8 @@ A
 Aplicaciones
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
-Olivia
+A
+A
 40514 30021 50514
 Resolucion de Problemas
 ¿Qué es una lista enlazada?\nA) Un arreglo de tamaño fijo\nB) Una estructura de nodos enlazados por punteros\nC) Una tabla hash
@@ -3093,7 +3093,7 @@ Fundamentos Teoricos
 ¿Qué es un diagrama UML?\nA) Un lenguaje de modelado visual de sistemas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-Eliana
+A
 40516 30013 50516
 Introduccion
 ¿Qué es una función de recompensa?\nA) Una función que indica la utilidad de una acción\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
@@ -3110,19 +3110,19 @@ A
 Buenas Practicas
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 ¿Qué es un heap?\nA) Un árbol binario completo que cumple la propiedad de montículo\nB) Una lista enlazada\nC) Una tabla hash
-B
+A
 A
 40519 30011 50519
 Conceptos Basicos
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué es la ingeniería de software?\nA) La disciplina que aplica ingeniería al desarrollo de software\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40520 30081 50520
 Proyecto Final
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es una red neuronal?\nA) Un modelo inspirado en el cerebro con capas de neuronas\nB) Un tipo de base de datos\nC) Un protocolo de red
-Noe
+A
 A
 40521 30019 50521
 Herramientas
@@ -3140,7 +3140,7 @@ A
 Resolucion de Problemas
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 ¿Qué es una base de datos relacional?\nA) Una base de datos organizada en tablas con relaciones\nB) Una base de datos NoSQL\nC) Un tipo de archivo
-B
+A
 A
 40524 30048 50524
 Proyecto Final
@@ -3182,8 +3182,8 @@ B
 Fundamentos Teoricos
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
-A
 B
+A
 40531 30047 50531
 Resolucion de Problemas
 ¿Qué es una clase?\nA) Una instancia de un objeto\nB) Una plantilla que define atributos y métodos\nC) Un tipo de variable
@@ -3218,7 +3218,7 @@ A
 Aplicaciones
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es la programación dinámica?\nA) Una técnica que resuelve problemas guardando subresultados\nB) Un paradigma orientado a objetos\nC) Un tipo de bucle
-Olivia
+A
 A
 40537 30017 50537
 Fundamentos Teoricos
@@ -3236,7 +3236,7 @@ A
 Repaso Integral
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 ¿Qué es la integración continua?\nA) Integrar cambios de código frecuentemente con pruebas automáticas\nB) Desplegar manualmente cada cambio\nC) Un tipo de base de datos
-B
+A
 A
 40540 30010 50540
 Herramientas
@@ -3260,7 +3260,7 @@ A
 Fundamentos Teoricos
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es el patrón Observer?\nA) Un patrón donde los observadores reciben notificaciones de cambios\nB) Un patrón de creación\nC) Un patrón de ordenamiento
-B
+A
 A
 40544 30034 50544
 Resolucion de Problemas
@@ -3278,8 +3278,8 @@ A
 Herramientas
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
-B
 A
+B
 40547 30073 50547
 Repaso Integral
 ¿Qué es el F1-score?\nA) La media armónica entre precisión y recall\nB) Un tipo de dataset\nC) Un protocolo de red
@@ -3309,7 +3309,7 @@ Casos Practicos
 ¿Qué es un sistema experto?\nA) Un sistema que emula la toma de decisiones de un experto\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué es una máscara de subred?\nA) Un número que indica qué parte de la IP pertenece a la red\nB) Un tipo de firewall\nC) Un protocolo de red
 A
-B
+A
 40552 30092 50552
 Fundamentos Teoricos
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
@@ -3326,7 +3326,7 @@ A
 Aplicaciones
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una interfaz?\nA) Una clase concreta\nB) Un contrato que define métodos sin implementación\nC) Un tipo de variable
-Olivia
+A
 B
 40555 30024 50555
 Herramientas
@@ -3344,25 +3344,25 @@ A
 Fundamentos Teoricos
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 ¿Cómo funciona quicksort?\nA) Elige un pivote y particiona el arreglo recursivamente\nB) Compara pares adyacentes\nC) Fusiona dos mitades ordenadas
-B
+A
 A
 40558 30022 50558
 Conceptos Basicos
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 ¿Qué es un ataque de phishing?\nA) Un engaño que suplanta identidad para robar datos\nB) Un ataque de fuerza bruta\nC) Un tipo de firewall
-B
+A
 A
 40559 30074 50559
 Proyecto Final
 ¿Qué es una metodología ágil?\nA) Un enfoque iterativo e incremental de desarrollo\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 A
-B
+A
 40560 30021 50560
 Proyecto Final
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
 ¿Qué es la notación Big-O?\nA) Una notación que describe el crecimiento asintótico de un algoritmo\nB) Un tipo de variable\nC) Una estructura de datos
-B
+A
 A
 40561 30082 50561
 Fundamentos Teoricos
@@ -3416,13 +3416,13 @@ A
 Conceptos Basicos
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 ¿Qué es el principio SOLID?\nA) Cinco principios de diseño orientado a objetos\nB) Un tipo de base de datos\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40570 30083 50570
 Fundamentos Teoricos
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 ¿Qué es el sesgo algorítmico?\nA) La tendencia de un modelo a favorecer ciertos grupos\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40571 30065 50571
 Fundamentos Teoricos
@@ -3441,12 +3441,12 @@ Herramientas
 ¿Qué significa O(n)?\nA) El tiempo crece linealmente con la entrada\nB) El tiempo es constante\nC) El tiempo crece exponencialmente
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 A
-B
+A
 40574 30016 50574
 Introduccion
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es el TDD?\nA) Desarrollo guiado por pruebas: primero la prueba, luego el código\nB) Un patrón de diseño\nC) Un tipo de base de datos
-A
+B
 A
 40575 30095 50575
 Repaso Integral
@@ -3458,13 +3458,13 @@ A
 Repaso Integral
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 ¿Qué es una lista enlazada?\nA) Un arreglo de tamaño fijo\nB) Una estructura de nodos enlazados por punteros\nC) Una tabla hash
-A
+B
 B
 40577 30034 50577
 Herramientas
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 ¿Qué es un daily standup?\nA) Una reunión diaria breve del equipo\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40578 30009 50578
 Resolucion de Problemas
@@ -3530,7 +3530,7 @@ B
 Casos Practicos
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué es el polimorfismo?\nA) La capacidad de un objeto de tomar varias formas\nB) La creación de múltiples clases\nC) La sobrecarga de constructores
-B
+A
 A
 40589 30079 50589
 Resolucion de Problemas
@@ -3560,14 +3560,14 @@ A
 Buenas Practicas
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Cómo funciona el ordenamiento burbuja?\nA) Compara pares adyacentes e intercambia hasta ordenar\nB) Divide el arreglo a la mitad\nC) Usa una función hash
-Olivia
+A
 A
 40594 30066 50594
 Aplicaciones
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
-B
-B
+A
+A
 40595 30009 50595
 Buenas Practicas
 ¿Qué es la computación en la nube?\nA) El uso de recursos informáticos a través de internet\nB) Un tipo de red local\nC) Un lenguaje de programación
@@ -3596,7 +3596,7 @@ A
 Conceptos Basicos
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es el patrón Observer?\nA) Un patrón donde los observadores reciben notificaciones de cambios\nB) Un patrón de creación\nC) Un patrón de ordenamiento
-Olivia
+A
 A
 40600 30047 50600
 Herramientas
@@ -3615,12 +3615,12 @@ Introduccion
 ¿Qué es la integración continua?\nA) Integrar cambios de código frecuentemente con pruebas automáticas\nB) Desplegar manualmente cada cambio\nC) Un tipo de base de datos
 ¿Qué es una excepción?\nA) Un evento anómalo que interrumpe el flujo normal del programa\nB) Un tipo de bucle\nC) Una variable global
 A
-B
+A
 40603 30004 50603
 Aplicaciones
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una métrica de evaluación?\nA) Una medida para evaluar el desempeño de un modelo\nB) Un tipo de dataset\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40604 30056 50604
 Casos Practicos
@@ -3669,7 +3669,7 @@ Casos Practicos
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 A
-B
+A
 40612 30068 50612
 Introduccion
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
@@ -3680,8 +3680,8 @@ A
 Fundamentos Teoricos
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
-Noe
-B
+A
+A
 40614 30069 50614
 Herramientas
 ¿Qué es un heap?\nA) Un árbol binario completo que cumple la propiedad de montículo\nB) Una lista enlazada\nC) Una tabla hash
@@ -3692,7 +3692,7 @@ A
 Buenas Practicas
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Cómo funciona el ordenamiento burbuja?\nA) Compara pares adyacentes e intercambia hasta ordenar\nB) Divide el arreglo a la mitad\nC) Usa una función hash
-Liam
+A
 A
 40616 30010 50616
 Repaso Integral
@@ -3711,7 +3711,7 @@ Buenas Practicas
 ¿Qué es un merge?\nA) La integración de cambios de una rama en otra\nB) Un tipo de commit\nC) Una rama
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 A
-A
+B
 40619 30045 50619
 Introduccion
 ¿Qué es la programación dinámica?\nA) Una técnica que resuelve problemas guardando subresultados\nB) Un paradigma orientado a objetos\nC) Un tipo de bucle
@@ -3728,7 +3728,7 @@ A
 Resolucion de Problemas
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
-A
+B
 A
 40622 30064 50622
 Herramientas
@@ -3752,7 +3752,7 @@ A
 Buenas Practicas
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 ¿Qué es la validación cruzada?\nA) Una técnica para evaluar modelos dividiendo los datos en pliegues\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40626 30056 50626
 Conceptos Basicos
@@ -3770,7 +3770,7 @@ A
 Resolucion de Problemas
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 ¿Qué es TCP?\nA) Un protocolo orientado a conexión y confiable\nB) Un protocolo no orientado a conexión\nC) Un tipo de base de datos
-A
+B
 A
 40629 30068 50629
 Proyecto Final
@@ -3830,20 +3830,20 @@ A
 Introduccion
 ¿Qué es PaaS?\nA) Infraestructura como servicio\nB) Plataforma como servicio: entornos de despliegue gestionados\nC) Software como servicio
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
-A
 B
+A
 40639 30066 50639
 Introduccion
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es un heap?\nA) Un árbol binario completo que cumple la propiedad de montículo\nB) Una lista enlazada\nC) Una tabla hash
-A
+B
 A
 40640 30026 50640
 Casos Practicos
 ¿Qué es el ciclo de vida del software?\nA) El conjunto de fases por las que pasa un software\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 A
-B
+A
 40641 30046 50641
 Casos Practicos
 ¿Qué es Kanban?\nA) Un método visual de gestión de flujo de trabajo\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -3855,7 +3855,7 @@ Proyecto Final
 ¿Qué es un agente inteligente?\nA) Una entidad que percibe su entorno y actúa en él\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-B
+A
 40643 30057 50643
 Resolucion de Problemas
 ¿Qué es la deuda técnica?\nA) El costo acumulado de decisiones de diseño subóptimas\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
@@ -3873,13 +3873,13 @@ Buenas Practicas
 ¿Qué es el principio SOLID?\nA) Cinco principios de diseño orientado a objetos\nB) Un tipo de base de datos\nC) Un algoritmo de ordenamiento
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 A
-B
+A
 40646 30026 50646
 Aplicaciones
 ¿Qué es un objeto?\nA) Una instancia de una clase\nB) Una plantilla de código\nC) Un método estático
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 A
-B
+A
 40647 30051 50647
 Fundamentos Teoricos
 ¿Cómo funciona el ordenamiento burbuja?\nA) Compara pares adyacentes e intercambia hasta ordenar\nB) Divide el arreglo a la mitad\nC) Usa una función hash
@@ -3909,7 +3909,7 @@ Introduccion
 ¿Qué significa O(n)?\nA) El tiempo crece linealmente con la entrada\nB) El tiempo es constante\nC) El tiempo crece exponencialmente
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 A
-A
+B
 40652 30078 50652
 Conceptos Basicos
 ¿Qué es un diagrama UML?\nA) Un lenguaje de modelado visual de sistemas\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -3932,8 +3932,8 @@ A
 Buenas Practicas
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
-Noe
+A
+A
 40656 30089 50656
 Buenas Practicas
 ¿Qué es una clave primaria?\nA) Un campo que identifica de forma única cada fila\nB) Un campo que referencia otra tabla\nC) Un tipo de índice
@@ -3950,14 +3950,14 @@ A
 Introduccion
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué es un algoritmo greedy?\nA) Una estrategia que elige la mejor opción local en cada paso\nB) Un algoritmo que prueba todas las opciones\nC) Un algoritmo de búsqueda binaria
-B
+A
 A
 40659 30099 50659
 Fundamentos Teoricos
 ¿Qué es un constructor?\nA) Un método que se ejecuta al crear un objeto\nB) Un método que destruye un objeto\nC) Un método estático
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 A
-B
+A
 40660 30013 50660
 Herramientas
 ¿Qué es la ingeniería de software?\nA) La disciplina que aplica ingeniería al desarrollo de software\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -3974,13 +3974,13 @@ B
 Aplicaciones
 ¿Qué es PaaS?\nA) Infraestructura como servicio\nB) Plataforma como servicio: entornos de despliegue gestionados\nC) Software como servicio
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
-A
 B
+A
 40663 30057 50663
 Buenas Practicas
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 ¿Qué es la búsqueda en profundidad?\nA) Un recorrido que explora lo más profundo posible antes de retroceder\nB) Un recorrido por niveles\nC) Una búsqueda binaria
-A
+B
 A
 40664 30036 50664
 Introduccion
@@ -3992,13 +3992,13 @@ A
 Aplicaciones
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
-Liam
-B
+A
+A
 40666 30009 50666
 Herramientas
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es la integración continua?\nA) Integrar cambios de código frecuentemente con pruebas automáticas\nB) Desplegar manualmente cada cambio\nC) Un tipo de base de datos
-Noe
+A
 A
 40667 30072 50667
 Casos Practicos
@@ -4022,7 +4022,7 @@ A
 Proyecto Final
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es la recursividad?\nA) Una técnica donde una función se llama a sí misma\nB) Un tipo de bucle infinito\nC) Una forma de declarar variables
-Noe
+A
 A
 40671 30090 50671
 Buenas Practicas
@@ -4040,14 +4040,14 @@ A
 Introduccion
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
-B
-B
+A
+A
 40674 30027 50674
 Resolucion de Problemas
 ¿Qué es un heap?\nA) Un árbol binario completo que cumple la propiedad de montículo\nB) Una lista enlazada\nC) Una tabla hash
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 A
-B
+A
 40675 30062 50675
 Fundamentos Teoricos
 ¿Qué es un requisito funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad\nC) Un tipo de red
@@ -4059,12 +4059,12 @@ Aplicaciones
 ¿Qué es una función hash?\nA) Una función que transforma datos en un valor de longitud fija\nB) Un tipo de cifrado simétrico\nC) Un protocolo de red
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 A
-A
+B
 40677 30023 50677
 Proyecto Final
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 ¿Qué es un recorrido BFS?\nA) Un recorrido en profundidad\nB) Un recorrido por niveles usando una cola\nC) Un recorrido aleatorio
-B
+A
 B
 40678 30068 50678
 Aplicaciones
@@ -4095,7 +4095,7 @@ Aplicaciones
 ¿Qué es un MDP?\nA) Un proceso de decisión de Markov\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 A
-B
+A
 40683 30030 50683
 Aplicaciones
 ¿Qué es la recursividad?\nA) Una técnica donde una función se llama a sí misma\nB) Un tipo de bucle infinito\nC) Una forma de declarar variables
@@ -4155,7 +4155,7 @@ Repaso Integral
 ¿Qué es un árbol binario?\nA) Un árbol donde cada nodo tiene como máximo dos hijos\nB) Un árbol con exactamente tres hijos\nC) Una lista doblemente enlazada
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 A
-B
+A
 40693 30093 50693
 Repaso Integral
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
@@ -4167,19 +4167,19 @@ Aplicaciones
 ¿Qué es la complejidad temporal?\nA) El espacio en disco usado\nB) El tiempo que tarda un algoritmo en función de la entrada\nC) La cantidad de líneas de código
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 B
-B
+A
 40695 30044 50695
 Proyecto Final
 ¿Qué es MongoDB?\nA) Una base de datos NoSQL orientada a documentos\nB) Una base de datos relacional\nC) Un lenguaje de programación
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 A
-A
+B
 40696 30085 50696
 Introduccion
 ¿Qué es Scrum?\nA) Un marco ágil con roles, eventos y artefactos\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 A
-B
+A
 40697 30014 50697
 Aplicaciones
 ¿Qué es una base de datos relacional?\nA) Una base de datos organizada en tablas con relaciones\nB) Una base de datos NoSQL\nC) Un tipo de archivo
@@ -4214,8 +4214,8 @@ B
 Buenas Practicas
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
-B
-B
+A
+A
 40703 30074 50703
 Fundamentos Teoricos
 ¿Qué es un algoritmo de ordenamiento?\nA) Un procedimiento para ordenar elementos de una colección\nB) Un tipo de búsqueda\nC) Una estructura de datos
@@ -4238,14 +4238,14 @@ A
 Casos Practicos
 ¿Qué es una máscara de subred?\nA) Un número que indica qué parte de la IP pertenece a la red\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es la programación orientada a objetos?\nA) Un paradigma basado en clases y objetos\nB) Un lenguaje de bajo nivel\nC) Un tipo de base de datos
-B
+A
 A
 40707 30021 50707
 Proyecto Final
 ¿Qué es el patrón Singleton?\nA) Un patrón que garantiza una única instancia de una clase\nB) Un patrón que crea múltiples objetos\nC) Un patrón de ordenamiento
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 A
-B
+A
 40708 30025 50708
 Proyecto Final
 ¿Qué es un algoritmo genético?\nA) Un algoritmo inspirado en la evolución biológica\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -4280,7 +4280,7 @@ A
 Conceptos Basicos
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es la computación en la nube?\nA) El uso de recursos informáticos a través de internet\nB) Un tipo de red local\nC) Un lenguaje de programación
-A
+B
 A
 40714 30032 50714
 Herramientas
@@ -4292,14 +4292,14 @@ B
 Buenas Practicas
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Qué es una tabla hash?\nA) Una estructura que asocia claves a valores mediante una función hash\nB) Una lista ordenada\nC) Un árbol de búsqueda
-B
+A
 A
 40716 30079 50716
 Herramientas
 ¿Qué es una clave foránea?\nA) Un campo que identifica de forma única cada fila\nB) Un campo que referencia la clave primaria de otra tabla\nC) Un tipo de consulta
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 B
-B
+A
 40717 30003 50717
 Introduccion
 ¿Qué es un commit?\nA) Un registro de cambios en el repositorio\nB) Una rama de Git\nC) Un tipo de merge
@@ -4353,7 +4353,7 @@ Fundamentos Teoricos
 ¿Qué es la ingeniería de software?\nA) La disciplina que aplica ingeniería al desarrollo de software\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 A
-A
+B
 40726 30029 50726
 Buenas Practicas
 ¿Qué es la encapsulación?\nA) Ocultar detalles internos y exponer solo lo necesario\nB) Heredar de otra clase\nC) Definir varios métodos con el mismo nombre
@@ -4364,7 +4364,7 @@ A
 Conceptos Basicos
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una métrica de evaluación?\nA) Una medida para evaluar el desempeño de un modelo\nB) Un tipo de dataset\nC) Un algoritmo de ordenamiento
-Eliana
+A
 A
 40728 30044 50728
 Introduccion
@@ -4389,7 +4389,7 @@ Casos Practicos
 ¿Qué es el F1-score?\nA) La media armónica entre precisión y recall\nB) Un tipo de dataset\nC) Un protocolo de red
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 A
-A
+B
 40732 30016 50732
 Introduccion
 ¿Qué es una lista enlazada?\nA) Un arreglo de tamaño fijo\nB) Una estructura de nodos enlazados por punteros\nC) Una tabla hash
@@ -4401,12 +4401,12 @@ Repaso Integral
 ¿Qué es un destructor?\nA) Un método que se ejecuta al crear un objeto\nB) Un método que se ejecuta al destruir un objeto\nC) Un constructor sobrecargado
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 B
-B
+A
 40734 30068 50734
 Proyecto Final
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es el patrón MVC?\nA) Un patrón que separa modelo, vista y controlador\nB) Un tipo de base de datos\nC) Un protocolo de red
-Liam
+A
 A
 40735 30067 50735
 Proyecto Final
@@ -4425,7 +4425,7 @@ Aplicaciones
 ¿Qué es un arreglo unidimensional?\nA) Una colección de elementos del mismo tipo accesibles por índice\nB) Una tabla con filas y columnas\nC) Un puntero doble
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 A
-Liam
+A
 40738 30032 50738
 Resolucion de Problemas
 ¿Qué es Kanban?\nA) Un método visual de gestión de flujo de trabajo\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -4442,14 +4442,14 @@ A
 Proyecto Final
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 ¿Qué es un product backlog?\nA) La lista priorizada de requisitos del producto\nB) Un tipo de base de datos\nC) Un lenguaje de programación
-B
+A
 A
 40741 30026 50741
 Conceptos Basicos
 ¿Qué es IaaS?\nA) Infraestructura como servicio: máquinas virtuales y redes\nB) Software como servicio\nC) Plataforma como servicio
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 A
-B
+A
 40742 30091 50742
 Conceptos Basicos
 ¿Qué es el TDD?\nA) Desarrollo guiado por pruebas: primero la prueba, luego el código\nB) Un patrón de diseño\nC) Un tipo de base de datos
@@ -4466,7 +4466,7 @@ B
 Aplicaciones
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 ¿Cómo funciona mergesort?\nA) Divide el arreglo, ordena cada mitad y las fusiona\nB) Elige un pivote\nC) Compara pares adyacentes
-A
+B
 A
 40745 30003 50745
 Casos Practicos
@@ -4491,7 +4491,7 @@ Herramientas
 ¿Qué es la validación cruzada?\nA) Una técnica para evaluar modelos dividiendo los datos en pliegues\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es una petición POST?\nA) Una petición para obtener un recurso\nB) Una petición para crear o enviar datos\nC) Una petición para eliminar datos
 A
-A
+B
 40749 30010 50749
 Buenas Practicas
 ¿Qué es una interfaz?\nA) Una clase concreta\nB) Un contrato que define métodos sin implementación\nC) Un tipo de variable
@@ -4503,7 +4503,7 @@ Introduccion
 ¿Qué es la complejidad temporal?\nA) El espacio en disco usado\nB) El tiempo que tarda un algoritmo en función de la entrada\nC) La cantidad de líneas de código
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
 B
-B
+A
 40751 30013 50751
 Aplicaciones
 ¿Qué es un recorrido BFS?\nA) Un recorrido en profundidad\nB) Un recorrido por niveles usando una cola\nC) Un recorrido aleatorio
@@ -4515,7 +4515,7 @@ Conceptos Basicos
 ¿Qué es la búsqueda en profundidad?\nA) Un recorrido que explora lo más profundo posible antes de retroceder\nB) Un recorrido por niveles\nC) Una búsqueda binaria
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 A
-A
+B
 40753 30096 50753
 Conceptos Basicos
 ¿Qué es un agente inteligente?\nA) Una entidad que percibe su entorno y actúa en él\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -4539,7 +4539,7 @@ Proyecto Final
 ¿Qué es un entorno en RL?\nA) El contexto donde un agente actúa y recibe recompensas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 A
-B
+A
 40757 30041 50757
 Proyecto Final
 ¿Qué es un ataque de phishing?\nA) Un engaño que suplanta identidad para robar datos\nB) Un ataque de fuerza bruta\nC) Un tipo de firewall
@@ -4562,7 +4562,7 @@ A
 Introduccion
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 ¿Qué es exploración vs explotación?\nA) El dilema entre probar acciones nuevas o usar las conocidas\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40761 30044 50761
 Repaso Integral
@@ -4586,8 +4586,8 @@ A
 Casos Practicos
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
-B
+A
+A
 40765 30092 50765
 Introduccion
 ¿Qué es un entorno en RL?\nA) El contexto donde un agente actúa y recibe recompensas\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -4604,7 +4604,7 @@ B
 Aplicaciones
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 ¿Qué es una red neuronal?\nA) Un modelo inspirado en el cerebro con capas de neuronas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
+A
 A
 40768 30065 50768
 Herramientas
@@ -4622,13 +4622,13 @@ B
 Casos Practicos
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué es Docker?\nA) Una plataforma para crear y ejecutar contenedores\nB) Un lenguaje de programación\nC) Un tipo de base de datos
-B
+A
 A
 40771 30082 50771
 Fundamentos Teoricos
 ¿Qué es PaaS?\nA) Infraestructura como servicio\nB) Plataforma como servicio: entornos de despliegue gestionados\nC) Software como servicio
 ¿Qué es un monolito?\nA) Una aplicación construida como una sola unidad\nB) Un tipo de base de datos\nC) Un protocolo de red
-A
+B
 A
 40772 30019 50772
 Repaso Integral
@@ -4641,7 +4641,7 @@ Aplicaciones
 ¿Qué es un recorrido DFS?\nA) Un recorrido por niveles\nB) Un recorrido en profundidad usando recursión o pila\nC) Un recorrido ordenado
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 B
-A
+B
 40774 30012 50774
 Introduccion
 ¿Qué es la arquitectura de software?\nA) La estructura de alto nivel de un sistema software\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
@@ -4676,8 +4676,8 @@ A
 Aplicaciones
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
-B
-B
+A
+A
 40780 30032 50780
 Conceptos Basicos
 ¿Qué es un servidor web?\nA) Un programa que atiende peticiones de clientes\nB) Un cliente de base de datos\nC) Un tipo de variable
@@ -4700,7 +4700,7 @@ A
 Resolucion de Problemas
 ¿Qué es el recall?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) Un tipo de red neuronal
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
-A
+B
 A
 40784 30065 50784
 Introduccion
@@ -4712,7 +4712,7 @@ A
 Buenas Practicas
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
 ¿Qué es un entorno en RL?\nA) El contexto donde un agente actúa y recibe recompensas\nB) Un tipo de base de datos\nC) Un protocolo de red
-B
+A
 A
 40786 30069 50786
 Conceptos Basicos
@@ -4725,7 +4725,7 @@ Proyecto Final
 ¿Qué es la ética en IA?\nA) El estudio de los impactos morales de la IA\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es una referencia?\nA) Una variable que almacena una dirección de memoria\nB) Un alias de una variable existente\nC) Un puntero nulo
 A
-A
+B
 40788 30064 50788
 Resolucion de Problemas
 ¿Qué es el patrón Factory?\nA) Un patrón que delega la creación de objetos a una fábrica\nB) Un patrón de herencia múltiple\nC) Un patrón de búsqueda
@@ -4736,8 +4736,8 @@ A
 Repaso Integral
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
-Noe
-B
+A
+A
 40790 30051 50790
 Casos Practicos
 ¿Cuál es la diferencia entre variable y constante?\nA) La variable puede cambiar su valor, la constante no\nB) Son exactamente iguales\nC) La constante se usa solo en bucles
@@ -4779,25 +4779,25 @@ Casos Practicos
 ¿Qué es un pull request?\nA) Una solicitud para revisar e integrar cambios\nB) Un tipo de commit\nC) Una rama de Git
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 A
-A
+B
 40797 30047 50797
 Aplicaciones
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
-A
+B
 A
 40798 30068 50798
 Conceptos Basicos
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué es HTTPS?\nA) HTTP sobre TLS, que cifra la comunicación\nB) Un protocolo sin cifrado\nC) Un tipo de base de datos
-A
+B
 A
 40799 30056 50799
 Conceptos Basicos
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué es una transacción?\nA) Un conjunto de operaciones que se ejecutan como una unidad\nB) Un tipo de tabla\nC) Una consulta SQL
-A
 B
+A
 40800 30075 50800
 Casos Practicos
 ¿Qué es una API REST?\nA) Un estilo arquitectónico basado en recursos y métodos HTTP\nB) Un tipo de base de datos\nC) Un lenguaje de programación
@@ -4809,7 +4809,7 @@ Proyecto Final
 ¿Qué significa O(n)?\nA) El tiempo crece linealmente con la entrada\nB) El tiempo es constante\nC) El tiempo crece exponencialmente
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 A
-B
+A
 40802 30090 50802
 Proyecto Final
 ¿Qué es un árbol AVL?\nA) Un árbol binario desbalanceado\nB) Un árbol binario balanceado con alturas logarítmicas\nC) Un grafo dirigido
@@ -4833,12 +4833,12 @@ Proyecto Final
 ¿Qué es una retrospectiva?\nA) Una reunión para reflexionar sobre el sprint\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 A
-B
+A
 40806 30034 50806
 Repaso Integral
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un sprint?\nA) Un periodo fijo de trabajo en Scrum\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40807 30084 50807
 Introduccion
@@ -4850,13 +4850,13 @@ A
 Resolucion de Problemas
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
-Liam
-B
+A
+A
 40809 30072 50809
 Casos Practicos
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una clase?\nA) Una instancia de un objeto\nB) Una plantilla que define atributos y métodos\nC) Un tipo de variable
-Eliana
+A
 B
 40810 30017 50810
 Resolucion de Problemas
@@ -4874,13 +4874,13 @@ A
 Fundamentos Teoricos
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
-B
+A
 A
 40813 30044 50813
 Buenas Practicas
 ¿Qué es la normalización?\nA) El proceso de organizar datos para reducir redundancia\nB) Un tipo de consulta\nC) Un algoritmo de ordenamiento
 ¿Qué es un servidor web?\nA) Un programa que atiende peticiones de clientes\nB) Un cliente de base de datos\nC) Un tipo de variable
-B
+A
 A
 40814 30033 50814
 Proyecto Final
@@ -4899,7 +4899,7 @@ Casos Practicos
 ¿Qué es la validación cruzada?\nA) Una técnica para evaluar modelos dividiendo los datos en pliegues\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 A
-A
+B
 40817 30087 50817
 Casos Practicos
 ¿Qué es un ataque de phishing?\nA) Un engaño que suplanta identidad para robar datos\nB) Un ataque de fuerza bruta\nC) Un tipo de firewall
@@ -4910,13 +4910,13 @@ A
 Conceptos Basicos
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 ¿Qué es IaaS?\nA) Infraestructura como servicio: máquinas virtuales y redes\nB) Software como servicio\nC) Plataforma como servicio
-B
+A
 A
 40819 30091 50819
 Buenas Practicas
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 ¿Qué es la complejidad temporal?\nA) El espacio en disco usado\nB) El tiempo que tarda un algoritmo en función de la entrada\nC) La cantidad de líneas de código
-B
+A
 B
 40820 30017 50820
 Aplicaciones
@@ -4934,8 +4934,8 @@ A
 Repaso Integral
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
-A
 B
+A
 40823 30042 50823
 Fundamentos Teoricos
 ¿Qué es un servidor web?\nA) Un programa que atiende peticiones de clientes\nB) Un cliente de base de datos\nC) Un tipo de variable
@@ -4964,26 +4964,26 @@ A
 Introduccion
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
 ¿Qué es una métrica de evaluación?\nA) Una medida para evaluar el desempeño de un modelo\nB) Un tipo de dataset\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40828 30044 50828
 Repaso Integral
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
-B
-B
+A
+A
 40829 30074 50829
 Repaso Integral
 ¿Qué es un constructor?\nA) Un método que se ejecuta al crear un objeto\nB) Un método que destruye un objeto\nC) Un método estático
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 A
-B
+A
 40830 30090 50830
 Herramientas
 ¿Qué es una función hash?\nA) Una función que transforma datos en un valor de longitud fija\nB) Un tipo de cifrado simétrico\nC) Un protocolo de red
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 A
-Noe
+A
 40831 30077 50831
 Casos Practicos
 ¿Qué es una API REST?\nA) Un estilo arquitectónico basado en recursos y métodos HTTP\nB) Un tipo de base de datos\nC) Un lenguaje de programación
@@ -4994,13 +4994,13 @@ A
 Repaso Integral
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 ¿Qué es el F1-score?\nA) La media armónica entre precisión y recall\nB) Un tipo de dataset\nC) Un protocolo de red
-B
+A
 A
 40833 30067 50833
 Fundamentos Teoricos
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un bug?\nA) Un error en el software\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-Liam
+A
 A
 40834 30041 50834
 Buenas Practicas
@@ -5012,8 +5012,8 @@ A
 Introduccion
 ¿Qué es el deep learning?\nA) El uso de redes neuronales con muchas capas\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
-B
-B
+A
+A
 40836 30026 50836
 Buenas Practicas
 ¿Qué es Kubernetes?\nA) Un orquestador de contenedores a gran escala\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -5030,14 +5030,14 @@ A
 Repaso Integral
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
-B
-B
+A
+A
 40839 30057 50839
 Herramientas
 ¿Qué es un algoritmo genético?\nA) Un algoritmo inspirado en la evolución biológica\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40840 30060 50840
 Introduccion
 ¿Qué es un algoritmo greedy?\nA) Una estrategia que elige la mejor opción local en cada paso\nB) Un algoritmo que prueba todas las opciones\nC) Un algoritmo de búsqueda binaria
@@ -5060,7 +5060,7 @@ A
 Resolucion de Problemas
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 ¿Qué es una clase?\nA) Una instancia de un objeto\nB) Una plantilla que define atributos y métodos\nC) Un tipo de variable
-B
+A
 B
 40844 30034 50844
 Buenas Practicas
@@ -5072,7 +5072,7 @@ A
 Conceptos Basicos
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
 ¿Qué es un algoritmo genético?\nA) Un algoritmo inspirado en la evolución biológica\nB) Un tipo de red neuronal\nC) Un protocolo de red
-A
+B
 A
 40846 30049 50846
 Repaso Integral
@@ -5084,14 +5084,14 @@ A
 Resolucion de Problemas
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
 ¿Qué es UDP?\nA) Un protocolo orientado a conexión\nB) Un protocolo no orientado a conexión y rápido\nC) Un lenguaje de marcado
-B
 A
+B
 40848 30036 50848
 Fundamentos Teoricos
 ¿Qué es un microservicio?\nA) Un servicio pequeño e independiente desplegable\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
 A
-B
+A
 40849 30060 50849
 Fundamentos Teoricos
 ¿Qué es un MDP?\nA) Un proceso de decisión de Markov\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -5114,7 +5114,7 @@ A
 Herramientas
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es el principio SOLID?\nA) Cinco principios de diseño orientado a objetos\nB) Un tipo de base de datos\nC) Un algoritmo de ordenamiento
-Olivia
+A
 A
 40853 30013 50853
 Conceptos Basicos
@@ -5157,7 +5157,7 @@ Herramientas
 ¿Qué es un sprint?\nA) Un periodo fijo de trabajo en Scrum\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es una tabla?\nA) Una estructura de filas y columnas que almacena datos\nB) Un tipo de índice\nC) Una consulta SQL
 A
-B
+A
 40860 30080 50860
 Proyecto Final
 ¿Qué es la ingeniería de software?\nA) La disciplina que aplica ingeniería al desarrollo de software\nB) Un tipo de red neuronal\nC) Un protocolo de red
@@ -5168,20 +5168,20 @@ A
 Fundamentos Teoricos
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 ¿Qué es la lógica difusa?\nA) Una lógica que permite valores de verdad parciales\nB) Un tipo de base de datos\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40862 30065 50862
 Resolucion de Problemas
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
-B
-B
+A
+A
 40863 30054 50863
 Conceptos Basicos
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
-B
-B
+A
+A
 40864 30042 50864
 Buenas Practicas
 ¿Cuál es la diferencia entre variable y constante?\nA) La variable puede cambiar su valor, la constante no\nB) Son exactamente iguales\nC) La constante se usa solo en bucles
@@ -5216,8 +5216,8 @@ A
 Fundamentos Teoricos
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
+B
 A
-Eliana
 40870 30094 50870
 Introduccion
 ¿Qué es una clave primaria?\nA) Un campo que identifica de forma única cada fila\nB) Un campo que referencia otra tabla\nC) Un tipo de índice
@@ -5300,7 +5300,7 @@ A
 Casos Practicos
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 ¿Qué es un agente inteligente?\nA) Una entidad que percibe su entorno y actúa en él\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40884 30075 50884
 Casos Practicos
@@ -5313,19 +5313,19 @@ Fundamentos Teoricos
 ¿Qué es el polimorfismo?\nA) La capacidad de un objeto de tomar varias formas\nB) La creación de múltiples clases\nC) La sobrecarga de constructores
 ¿Qué es una excepción?\nA) Un evento anómalo que interrumpe el flujo normal del programa\nB) Un tipo de bucle\nC) Una variable global
 A
-B
+A
 40886 30007 50886
 Conceptos Basicos
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
-B
-B
+A
+A
 40887 30043 50887
 Casos Practicos
 ¿Qué es la división y conquista?\nA) Dividir el problema en subproblemas, resolverlos y combinarlos\nB) Elegir la mejor opción local\nC) Guardar subresultados
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 A
-B
+A
 40888 30030 50888
 Aplicaciones
 ¿Qué es una retrospectiva?\nA) Una reunión para reflexionar sobre el sprint\nB) Un tipo de base de datos\nC) Un lenguaje de programación
@@ -5336,7 +5336,7 @@ A
 Conceptos Basicos
 ¿Qué es el monitoreo?\nA) La observación continua del estado del sistema\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una estructura de datos?\nA) Un tipo de base de datos\nB) Una forma de organizar datos en memoria\nC) Un paradigma de programación
-Eliana
+A
 B
 40890 30062 50890
 Repaso Integral
@@ -5373,12 +5373,12 @@ Casos Practicos
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
 ¿Qué es un código de estado HTTP?\nA) Un número que indica el resultado de una petición HTTP\nB) Un tipo de variable\nC) Un método de ordenamiento
 A
-B
+A
 40896 30008 50896
 Fundamentos Teoricos
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 ¿Qué es exploración vs explotación?\nA) El dilema entre probar acciones nuevas o usar las conocidas\nB) Un tipo de red neuronal\nC) Un algoritmo de ordenamiento
-B
+A
 A
 40897 30099 50897
 Proyecto Final
@@ -5396,19 +5396,19 @@ A
 Herramientas
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 ¿Qué es un algoritmo de ordenamiento?\nA) Un procedimiento para ordenar elementos de una colección\nB) Un tipo de búsqueda\nC) Una estructura de datos
-B
+A
 A
 40900 30072 50900
 Aplicaciones
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40901 30028 50901
 Fundamentos Teoricos
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 ¿Qué es un recorrido DFS?\nA) Un recorrido por niveles\nB) Un recorrido en profundidad usando recursión o pila\nC) Un recorrido ordenado
-A
+B
 B
 40902 30039 50902
 Resolucion de Problemas
@@ -5462,8 +5462,8 @@ A
 Fundamentos Teoricos
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
-B
 A
+B
 40911 30043 50911
 Buenas Practicas
 ¿Qué es la división y conquista?\nA) Dividir el problema en subproblemas, resolverlos y combinarlos\nB) Elegir la mejor opción local\nC) Guardar subresultados
@@ -5480,7 +5480,7 @@ B
 Repaso Integral
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
-B
+A
 A
 40914 30079 50914
 Proyecto Final
@@ -5576,14 +5576,14 @@ A
 Repaso Integral
 ¿Qué es el aprendizaje no supervisado?\nA) El aprendizaje con datos etiquetados\nB) El aprendizaje con datos sin etiquetas\nC) Un tipo de cifrado
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
-A
+B
 A
 40930 30046 50930
 Repaso Integral
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
-B
-B
+A
+A
 40931 30009 50931
 Conceptos Basicos
 ¿Qué es una red neuronal?\nA) Un modelo inspirado en el cerebro con capas de neuronas\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -5624,7 +5624,7 @@ A
 Conceptos Basicos
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 ¿Qué es el aprendizaje automático?\nA) El campo que estudia algoritmos que aprenden de datos\nB) Un tipo de red\nC) Un protocolo
-A
+B
 A
 40938 30018 50938
 Introduccion
@@ -5642,14 +5642,14 @@ A
 Herramientas
 ¿Qué es un requisito no funcional?\nA) Una función que el sistema debe cumplir\nB) Una restricción de calidad como rendimiento o seguridad\nC) Un tipo de red
 ¿Qué es la refactorización?\nA) Mejorar la estructura interna del código sin cambiar su comportamiento\nB) Agregar nuevas funcionalidades\nC) Eliminar código
-A
+B
 A
 40941 30064 50941
 Proyecto Final
 ¿Para qué sirve un bucle for?\nA) Para declarar variables\nB) Para repetir un bloque un número conocido de veces\nC) Para definir funciones
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 B
-B
+A
 40942 30056 50942
 Fundamentos Teoricos
 ¿Qué es el despliegue continuo?\nA) Desplegar automáticamente cada cambio que pasa las pruebas\nB) Integrar cambios manualmente\nC) Un tipo de red
@@ -5660,7 +5660,7 @@ A
 Proyecto Final
 ¿Qué es una excepción?\nA) Un evento anómalo que interrumpe el flujo normal del programa\nB) Un tipo de bucle\nC) Una variable global
 ¿Qué es la deuda técnica?\nA) El costo acumulado de decisiones de diseño subóptimas\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
+A
 A
 40944 30043 50944
 Introduccion
@@ -5678,7 +5678,7 @@ A
 Aplicaciones
 ¿Qué es SaaS?\nA) Software como servicio: aplicaciones accesibles por internet\nB) Infraestructura como servicio\nC) Plataforma como servicio
 ¿Qué es Scrum?\nA) Un marco ágil con roles, eventos y artefactos\nB) Un tipo de base de datos\nC) Un lenguaje de programación
-B
+A
 A
 40947 30098 50947
 Proyecto Final
@@ -5697,7 +5697,7 @@ Introduccion
 ¿Qué es un sistema experto?\nA) Un sistema que emula la toma de decisiones de un experto\nB) Un tipo de base de datos\nC) Un lenguaje de programación
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40950 30040 50950
 Fundamentos Teoricos
 ¿Qué es la sobrecarga de métodos?\nA) Definir varios métodos con el mismo nombre pero distinta firma\nB) Redefinir un método heredado\nC) Eliminar un método
@@ -5708,20 +5708,20 @@ A
 Aplicaciones
 ¿Qué es un log?\nA) Un registro de eventos del sistema\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
 ¿Qué es un pull request?\nA) Una solicitud para revisar e integrar cambios\nB) Un tipo de commit\nC) Una rama de Git
-Noe
+A
 A
 40952 30073 50952
 Aplicaciones
 ¿Qué es la depuración?\nA) El proceso de encontrar y corregir errores\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
-Olivia
+A
 A
 40953 30060 50953
 Buenas Practicas
 ¿Qué es un monolito?\nA) Una aplicación construida como una sola unidad\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es una rama en Git?\nA) Una línea independiente de desarrollo\nB) Un commit\nC) Un repositorio remoto
 A
-B
+A
 40954 30028 50954
 Conceptos Basicos
 ¿Qué es la herencia?\nA) La capacidad de una clase de heredar de otra\nB) La capacidad de un objeto de tomar varias formas\nC) Ocultar atributos
@@ -5750,8 +5750,8 @@ A
 Introduccion
 ¿Qué es XML?\nA) Un formato de marcado extensible para estructurar datos\nB) Un protocolo de red\nC) Un lenguaje de programación
 ¿Qué es un protocolo de red?\nA) Un conjunto de reglas para la comunicación entre sistemas\nB) Un tipo de hardware\nC) Un lenguaje de programación
-B
-B
+A
+A
 40959 30072 50959
 Proyecto Final
 ¿Qué es Kubernetes?\nA) Un orquestador de contenedores a gran escala\nB) Un tipo de base de datos\nC) Un protocolo de red
@@ -5762,8 +5762,8 @@ A
 Fundamentos Teoricos
 ¿Qué diferencia hay entre memoria estática y dinámica?\nA) La estática se asigna en compilación, la dinámica en ejecución\nB) Son iguales\nC) La dinámica se asigna en compilación
 ¿Qué es la observabilidad?\nA) La capacidad de entender el estado interno desde afuera\nB) Un tipo de red neuronal\nC) Un lenguaje de programación
-B
-Liam
+A
+A
 40961 30075 50961
 Aplicaciones
 ¿Qué es Git?\nA) Un sistema de control de versiones distribuido\nB) Un lenguaje de programación\nC) Un tipo de base de datos
@@ -5780,31 +5780,31 @@ A
 Buenas Practicas
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 ¿Qué es una clave primaria?\nA) Un campo que identifica de forma única cada fila\nB) Un campo que referencia otra tabla\nC) Un tipo de índice
-B
+A
 A
 40964 30055 50964
 Conceptos Basicos
 ¿Qué es la integración continua?\nA) Integrar cambios de código frecuentemente con pruebas automáticas\nB) Desplegar manualmente cada cambio\nC) Un tipo de base de datos
 ¿Qué es la memoización?\nA) Almacenar resultados de subproblemas para evitar recalcularlos\nB) Un tipo de recursión\nC) Una técnica de ordenamiento
 A
-B
+A
 40965 30013 50965
 Resolucion de Problemas
 ¿Qué es el patrón MVC?\nA) Un patrón que separa modelo, vista y controlador\nB) Un tipo de base de datos\nC) Un protocolo de red
 ¿Qué es un conflicto en Git?\nA) Un choque entre cambios incompatibles en Git\nB) Un tipo de commit\nC) Una rama
 A
-B
+A
 40966 30060 50966
 Fundamentos Teoricos
 ¿Qué es un certificado SSL?\nA) Un certificado digital que autentica un servidor\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es un índice?\nA) Una estructura que acelera la búsqueda de filas\nB) Una clave primaria\nC) Un tipo de tabla
-B
-B
+A
+A
 40967 30041 50967
 Casos Practicos
 ¿Qué es el aprendizaje por refuerzo?\nA) El aprendizaje basado en recompensas y castigos\nB) El aprendizaje con datos etiquetados\nC) Un tipo de cifrado
 ¿Qué es un ataque DDoS?\nA) Un ataque que satura un servicio con tráfico masivo\nB) Un ataque de inyección SQL\nC) Un tipo de cifrado
-B
+A
 A
 40968 30035 50968
 Herramientas
@@ -5853,7 +5853,7 @@ Introduccion
 ¿Qué es el TDD?\nA) Desarrollo guiado por pruebas: primero la prueba, luego el código\nB) Un patrón de diseño\nC) Un tipo de base de datos
 ¿Qué es JSON?\nA) Un formato ligero de intercambio de datos basado en texto\nB) Un lenguaje de programación\nC) Un tipo de base de datos
 A
-B
+A
 40976 30048 50976
 Proyecto Final
 ¿Qué significa O(n)?\nA) El tiempo crece linealmente con la entrada\nB) El tiempo es constante\nC) El tiempo crece exponencialmente
@@ -5877,7 +5877,7 @@ Conceptos Basicos
 ¿Qué es un arreglo unidimensional?\nA) Una colección de elementos del mismo tipo accesibles por índice\nB) Una tabla con filas y columnas\nC) Un puntero doble
 ¿Qué es un documento en NoSQL?\nA) Una unidad de datos almacenada en formato similar a JSON\nB) Una tabla relacional\nC) Un tipo de índice
 A
-B
+A
 40980 30035 50980
 Conceptos Basicos
 ¿Qué es la búsqueda lineal?\nA) Recorrer elemento por elemento hasta encontrar el valor\nB) Dividir el arreglo a la mitad\nC) Usar una función hash
@@ -5900,14 +5900,14 @@ A
 Fundamentos Teoricos
 ¿Qué es una máscara de subred?\nA) Un número que indica qué parte de la IP pertenece a la red\nB) Un tipo de firewall\nC) Un protocolo de red
 ¿Qué es un sprint?\nA) Un periodo fijo de trabajo en Scrum\nB) Un tipo de red neuronal\nC) Un protocolo de red
-B
+A
 A
 40984 30000 50984
 Introduccion
 ¿Qué es el underfitting?\nA) Cuando un modelo se ajusta demasiado a los datos\nB) Cuando un modelo no captura la complejidad de los datos\nC) Un tipo de cifrado
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
-A
 B
+A
 40985 30051 50985
 Conceptos Basicos
 ¿Qué es la lógica difusa?\nA) Una lógica que permite valores de verdad parciales\nB) Un tipo de base de datos\nC) Un algoritmo de ordenamiento
@@ -5919,13 +5919,13 @@ Fundamentos Teoricos
 ¿Qué es el patrón Singleton?\nA) Un patrón que garantiza una única instancia de una clase\nB) Un patrón que crea múltiples objetos\nC) Un patrón de ordenamiento
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 A
-B
+A
 40987 30033 50987
 Conceptos Basicos
 ¿Qué es un sprint?\nA) Un periodo fijo de trabajo en Scrum\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es un cliente?\nA) Un programa que solicita servicios a un servidor\nB) Un servidor de base de datos\nC) Un tipo de red
 A
-B
+A
 40988 30048 50988
 Resolucion de Problemas
 ¿Qué es la recursión de cola?\nA) Una recursión donde la llamada recursiva es la última operación\nB) Una recursión infinita\nC) Una recursión sin caso base
@@ -5949,19 +5949,19 @@ Introduccion
 ¿Qué es NoSQL?\nA) Un tipo de base de datos no relacional\nB) Un lenguaje de consulta\nC) Un tipo de índice
 ¿Qué es una excepción?\nA) Un evento anómalo que interrumpe el flujo normal del programa\nB) Un tipo de bucle\nC) Una variable global
 A
-B
+A
 40992 30041 50992
 Introduccion
 ¿Qué es Kanban?\nA) Un método visual de gestión de flujo de trabajo\nB) Un tipo de red neuronal\nC) Un protocolo de red
 ¿Qué es el cifrado asimétrico?\nA) Un cifrado que usa la misma clave\nB) Un cifrado que usa una clave pública y otra privada\nC) Un tipo de firewall
 A
-A
+B
 40993 30026 50993
 Repaso Integral
 ¿Qué es un algoritmo de ordenamiento?\nA) Un procedimiento para ordenar elementos de una colección\nB) Un tipo de búsqueda\nC) Una estructura de datos
 ¿Qué es un contenedor?\nA) Una unidad ligera que empaqueta una aplicación y sus dependencias\nB) Una máquina virtual completa\nC) Un tipo de red
 A
-B
+A
 40994 30068 50994
 Herramientas
 ¿Qué es una interfaz?\nA) Una clase concreta\nB) Un contrato que define métodos sin implementación\nC) Un tipo de variable
@@ -5979,12 +5979,12 @@ Proyecto Final
 ¿Cómo funciona el ordenamiento burbuja?\nA) Compara pares adyacentes e intercambia hasta ordenar\nB) Divide el arreglo a la mitad\nC) Usa una función hash
 ¿Qué es un firewall?\nA) Un dispositivo que filtra tráfico según reglas de seguridad\nB) Un tipo de servidor web\nC) Un lenguaje de programación
 A
-B
+A
 40997 30008 50997
 Resolucion de Problemas
 ¿Qué es la precisión?\nA) La proporción de predicciones positivas correctas\nB) La proporción de positivos reales detectados\nC) La media armónica entre precisión y recall
 ¿Qué es un objeto?\nA) Una instancia de una clase\nB) Una plantilla de código\nC) Un método estático
-B
+A
 A
 40998 30044 50998
 Proyecto Final

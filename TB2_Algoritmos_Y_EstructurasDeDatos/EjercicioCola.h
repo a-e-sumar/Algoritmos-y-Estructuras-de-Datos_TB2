@@ -34,7 +34,7 @@ public:
     //pidsEjercicios: vector<int> de la Leccion
     //agregar despues de implementar HistorialEjercicio
     //para filtar los IDs de los ejercicios que ya estan completados
-    EjercicioCola(const vector<T>& pidsEjercicios) {
+    EjercicioCola(const vector<int>& pidsEjercicios) {
         frente = nullptr;
         fin = nullptr;
         cantidad = 0;

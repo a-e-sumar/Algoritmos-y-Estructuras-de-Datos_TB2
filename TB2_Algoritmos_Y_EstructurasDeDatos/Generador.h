@@ -600,6 +600,7 @@ void generarLeccionesEjercicios(LeccionListaDoble<Leccion>& lecciones, Ejercicio
             int idxPregunta = rand() % cantidadPreguntas();
             string enunciado = preguntas[idxPregunta];
             string respuesta = respuestas[idxPregunta];
+            //cout << "\n[DEBUG] Respuesta guardada: " << respuesta << endl;
 
             Ejercicio newEjercicio(idEjercicio, idLeccion, enunciado, respuesta);
             if (ejercicios.insertar(newEjercicio)) ejerciciosInsertados++;
@@ -754,7 +755,7 @@ void generarProgresoHistoriales(ProgresoHashTable<Progreso>& progresos, Jerarqui
         nuevoProgreso.actualizarProgreso();
 
         if (progresos.insertar(nuevoProgreso)) {
-
+            progresos.getProgreso(idEstudiante)->actualizarProgreso();
             estudiante->setProgreso(nuevoProgreso.getProgresoCurso());
             progresosInsertados++;
         }

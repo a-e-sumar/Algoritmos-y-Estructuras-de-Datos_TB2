@@ -52,9 +52,15 @@ public:
 	int getCantidad() { return cantidad; }
 	bool estaVacia() { return head == nullptr; }
 	
-	T getLeccion() {
-		if (head != nullptr) return head->dato;
-		return T();
+	T getLeccion(int id) {
+		NodoLeccion<T>* actual = head;
+		while (actual != nullptr) {
+			if (actual->dato.getIdLeccion() == id) {
+				return actual->dato;
+			}
+			actual = actual->siguiente;
+		}
+		return actual->dato;
 	}
 
 	// Metodos
