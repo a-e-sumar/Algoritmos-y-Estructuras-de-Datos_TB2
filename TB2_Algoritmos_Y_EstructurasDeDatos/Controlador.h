@@ -2,6 +2,7 @@
 #include "Generador.h"
 #include "Pantallas.h"
 #include "GestorArchivos.h"
+#include "EjercicioCola.h"
 
 class Controlador
 {

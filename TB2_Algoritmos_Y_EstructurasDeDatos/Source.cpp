@@ -1,11 +1,12 @@
 #include <iostream>
+#include <windows.h>
 using namespace std;
-#include "Pruebas.h"
 #include "Controlador.h"
 
 int main()
 {
-    //ejecutarPruebas();
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
     Controlador* controlador = new Controlador();
 
     controlador->programa();

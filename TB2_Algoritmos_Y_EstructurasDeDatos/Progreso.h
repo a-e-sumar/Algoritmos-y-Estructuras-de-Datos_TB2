@@ -5,7 +5,6 @@
 using namespace std;
 
 #include "HistorialEjercicio.h"
-#include "HistorialEvaluacion.h"
 #include "JerarquiaCursoGrafo.h"
 
 struct ProgresoLeccion {
@@ -36,7 +35,6 @@ private:
 	int idxCurso;
 
 	HistorialEjercicio historialEjercicios;
-	HistorialEvaluacion historialEvaluaciones;
 
 public:
 	Progreso() {
@@ -92,7 +90,6 @@ public:
 		return progresoModulos[idxM].progresoLecciones[idxL].progreso;
 	}
 	HistorialEjercicio& getHistorialEjercicios() { return historialEjercicios; }
-	HistorialEvaluacion& getHistorialEvaluaciones() { return historialEvaluaciones; }
 
 	// Metodos
 	bool registrarEjercicio(int idEjercicio) {
@@ -104,7 +101,6 @@ public:
 
 		return registrado;
 	}
-	bool registrarEvaluacion(int idEvaluacion, int intentos = 1) { return historialEvaluaciones.registrar(idEvaluacion, intentos); }
 	void mostrar() {
 		cout << "\n=== Progreso del curso ===\n";
 		cout << "ID Estudiante: " << idEstudiante << endl << endl;
