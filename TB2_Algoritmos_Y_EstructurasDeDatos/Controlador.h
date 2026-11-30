@@ -114,17 +114,7 @@ public:
 				pausarPantalla();
 				break;
 			}
-			case 2: { // IMPLEMENTAR
-				cout << "Por implementar..." << endl;
-				pausarPantalla();
-				break;
-			}
-			case 3: { // IMPLEMENTAR
-				cout << "Por implementar..." << endl;
-				pausarPantalla();
-				break;
-			}
-			case 4: {
+			case 2: {
 				int idBuscado;
 				cout << "Ingrese el ID del estudiante a buscar: ";
 				cin >> idBuscado;
@@ -132,44 +122,44 @@ public:
 				pausarPantalla();
 				break;
 			}
-			case 5: {
+			case 3: {
 				gestor.mayorProgreso();
 				pausarPantalla();
 				break;
 			}
-			case 6: {
+			case 4: {
 				gestor.menorProgreso();
 				pausarPantalla();
 				break;
 			}
-			case 7: {
+			case 5: {
 				gestor.ordenarProgreso();
 				pausarPantalla();
 				break;
 			}
-			case 8: {
+			case 6: {
 				gestor.ordenarID();
 				pausarPantalla();
 				break;
 			}
-			case 9: {
+			case 7: {
 				gestor.ordenarNombre();
 				pausarPantalla();
 				break;
 			}
-			case 10: {
+			case 8: {
 				cursosEstructura.getCurso(idCurso)->mostrarCurso();
 				pausarPantalla();
 				break;
 			}
-			case 11: {
+			case 9: {
 				pantallaCierreSesion();
 				break;
 			}
 			default:
 				break;
 			}
-		} while (opProfesor != 11);
+		} while (opProfesor != 9);
 	}
 	void estudianteLogica() {
 		int opEstudiante;

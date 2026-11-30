@@ -60,19 +60,17 @@ int pantallaProfesor(string nombre) {
         encabezadoPantalla();
         cout << "Bienvenido/a, " << nombre << endl << endl;
         cout << "1. Ver lista de estudiantes" << endl;
-        cout << "2. Agregar estudiante" << endl;
-        cout << "3. Eliminar estudiante" << endl;
-        cout << "4. Buscar estudiante por ID" << endl;
-        cout << "5. Ver estudiante con mayor progreso" << endl;
-        cout << "6. Ver estudiante con menor progreso" << endl;
-        cout << "7. Ordenar estudiantes por progreso" << endl;
-        cout << "8. Ordenar estudiantes por ID" << endl;
-        cout << "9. Ordenar estudiantes por nombre" << endl;
-        cout << "10. Ver informacion del curso" << endl;
-        cout << "11. Cerrar sesion" << endl << endl;
+        cout << "2. Buscar estudiante por ID" << endl;
+        cout << "3. Ver estudiante con mayor progreso" << endl;
+        cout << "4. Ver estudiante con menor progreso" << endl;
+        cout << "5. Ordenar estudiantes por progreso" << endl;
+        cout << "6. Ordenar estudiantes por ID" << endl;
+        cout << "7. Ordenar estudiantes por nombre" << endl;
+        cout << "8. Ver informacion del curso" << endl;
+        cout << "9. Cerrar sesion" << endl << endl;
         cout << "Seleccione: ";
         cin >> opcion;
-    } while (opcion < 1 || opcion > 11);
+    } while (opcion < 1 || opcion > 9);
     return opcion;
 }
 
